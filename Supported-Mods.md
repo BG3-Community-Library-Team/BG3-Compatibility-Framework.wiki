@@ -6,8 +6,10 @@ The Subclass Compatibility Framework is the way that the Community Library provi
 |---------|------------------------------|----------------|
 | Bard | [College of Glamour](https://www.nexusmods.com/baldursgate3/mods/741)| [Bonebreaker687](https://www.nexusmods.com/baldursgate3/users/9228502)         |
 | Cleric | [Cleric Subclasses](https://www.nexusmods.com/baldursgate3/mods/432)| [baltavi](https://www.nexusmods.com/baldursgate3/users/6366410)         |
+| Fighter | [Arcane Archer - Subclass](https://www.nexusmods.com/baldursgate3/mods/1747/) | [ShivasShadow](https://www.nexusmods.com/baldursgate3/users/94470308)
 | Fighter | [Marksman](https://www.nexusmods.com/baldursgate3/mods/1278)| [afftor](https://www.nexusmods.com/baldursgate3/users/968899)         |
 | Fighter | [Diamon's Mystic Manual Subclasses](https://www.nexusmods.com/baldursgate3/mods/1599)| [Backburner26](https://www.nexusmods.com/baldursgate3/users/19603604)|
+| Monk    | [Way of the Drunken Master](https://www.nexusmods.com/baldursgate3/mods/1832) | [JohnnyTheSneeder](https://www.nexusmods.com/baldursgate3/users/188742234) |
 | Monk    | [Kensei](https://www.nexusmods.com/baldursgate3/mods/1330)| [YuukaYunna](https://www.nexusmods.com/baldursgate3/users/45490107)     |
 | Monk    | [Sun Soul](https://www.nexusmods.com/baldursgate3/mods/1467)| [Kingdomyoshi](https://www.nexusmods.com/baldursgate3/users/27186944)   |
 | Monk    | [Way of Mercy](https://www.nexusmods.com/baldursgate3/mods/1749)| [PlatypusVenom](https://www.nexusmods.com/users/159098228)   |
