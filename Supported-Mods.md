@@ -7,7 +7,7 @@ The Subclass Compatibility Framework is the way that the Community Library provi
 | Bard | [College of Glamour](https://www.nexusmods.com/baldursgate3/mods/741)| [Bonebreaker687](https://www.nexusmods.com/baldursgate3/users/9228502)         |
 | Cleric | [Cleric Subclasses](https://www.nexusmods.com/baldursgate3/mods/432)| [baltavi](https://www.nexusmods.com/baldursgate3/users/6366410)         |
 | Cleric | [Death Domain Subclass for Cleric](https://www.nexusmods.com/baldursgate3/mods/1552) | [CrackerJackGCO](https://www.nexusmods.com/baldursgate3/users/85819) |
-| Druit 
+| Druid  | [Circle of Dreams](https://www.nexusmods.com/baldursgate3/mods/1844) | [Kingdomyoshi](https://www.nexusmods.com/baldursgate3/users/27186944)
 | Fighter | [Arcane Archer - Subclass](https://www.nexusmods.com/baldursgate3/mods/1747/) | [ShivasShadow](https://www.nexusmods.com/baldursgate3/users/94470308) |
 | Fighter | [Marksman](https://www.nexusmods.com/baldursgate3/mods/1278)| [afftor](https://www.nexusmods.com/baldursgate3/users/968899)         |
 | Fighter | [Diamon's Mystic Manual Subclasses](https://www.nexusmods.com/baldursgate3/mods/1599)| [Backburner26](https://www.nexusmods.com/baldursgate3/users/19603604)|
