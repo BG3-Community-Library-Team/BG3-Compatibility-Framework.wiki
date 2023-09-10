@@ -58,10 +58,10 @@ The Subclass Compatibility Framework is the way that the Community Library provi
 ### Warlock
 | Mod                          | Author         | Version |
 |------------------------------|----------------|---------|
-| [Celestial](https://www.nexusmods.com/baldursgate3/mods/1567)| [GladoffelLp](https://www.nexusmods.com/baldursgate3/users/53077816) | 1.0.0 |
+| [Celestial](https://www.nexusmods.com/baldursgate3/mods/1567)| [FluffyDragon24](https://www.nexusmods.com/baldursgate3/users/130905368) | 1.0.0 |
 | [Hexblade](https://www.nexusmods.com/baldursgate3/mods/1100)| [Feriat111](https://www.nexusmods.com/baldursgate3/users/26820389)      | 1.0.0 |
 | [Necromancer - Dread Overlord](https://www.nexusmods.com/baldursgate3/mods/394) | [dreadoverlord](https://www.nexusmods.com/baldursgate3/users/88747523)  | 1.0.0 |
-| [The Raven Queen](https://www.nexusmods.com/baldursgate3/mods/1895)| [FluffyDragon24](https://www.nexusmods.com/baldursgate3/users/130905368) | 1.1.0 |
+| [The Raven Queen](https://www.nexusmods.com/baldursgate3/mods/1895)| [GladoffelLp](https://www.nexusmods.com/baldursgate3/users/53077816) | 1.1.0 |
 
 ### Wizard
 | Mod                          | Author         | Version |
