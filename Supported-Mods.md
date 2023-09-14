@@ -19,7 +19,7 @@ The Subclass Compatibility Framework is the way that the Community Library provi
 | Mod                          | Author         | Version |
 |------------------------------|----------------|---------|
 | [Circle of Dreams](https://www.nexusmods.com/baldursgate3/mods/1844) | [Kingdomyoshi](https://www.nexusmods.com/baldursgate3/users/27186944) |1.0.0 |
-| [Circle of Stars](https://www.nexusmods.com/baldursgate3/mods/505) | [havsglimt](https://www.nexusmods.com/baldursgate3/users/77184368) |1.2.0 (Unreleased) |
+| [Circle of Stars](https://www.nexusmods.com/baldursgate3/mods/505) | [havsglimt](https://www.nexusmods.com/baldursgate3/users/77184368) |2.0.0 |
 | [Circle of Wildfire](https://www.nexusmods.com/baldursgate3/mods/2044) | [Kingdomyoshi](https://www.nexusmods.com/baldursgate3/users/27186944)| 1.1.0 |
 
 ### Fighter
