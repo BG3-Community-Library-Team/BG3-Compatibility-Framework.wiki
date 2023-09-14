@@ -69,7 +69,7 @@ BonebreakerGlamour = { -- College of Glamour by Bonebreaker687
 
 ***class:*** This must always be a lowercase name of the main class you're working with. Valid values are: `barbarian`, `bard`, `cleric`, `druid`, `fighter`, `monk`, `paladin`, `ranger`, `rogue`, `sorcerer`, `warlock`, `wizard`.
 
-***subClassName:*** This should be a localized name for your subclass. It's used to sort the list of Subclasses, ensuring they all display in alphabetical order.
+***subClassName:*** This should be a localized name for your subclass. This will be used in a future update to sort the list of Subclasses, ensuring they all display in alphabetical order.
 
 Once you've inserted your Subclass Object with the relevant data, it's time to test your changes, and then submit. Save the file, and package the mod using the Modder's Multitool. When you load it, you'll want to slot it in at the **bottom** of your load order.
 
