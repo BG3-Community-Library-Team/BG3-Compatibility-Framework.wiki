@@ -57,7 +57,7 @@ Now you're all done! Be sure your mod loads earlier than `SubclassCompatibilityF
 
 ## Integrating Support into SCF
 
-You only need to add a small amount of code to the `ClassClassName.lua` file: 
+If you'd rather use the integrated support method, you only need to add a small amount of code to the `ClassClassName.lua` file: 
 
 1. `SubclassCompatibilityFramework/Mods/SubclassCompatibilityFramework/ScriptExtender/Lua/SubclassSupport/ClassCLASSNAME.lua`
 
@@ -86,15 +86,7 @@ local subClasses = {
     subClassGuid = "5c6d6be7-f302-4dfa-9545-3dc719f1abbd",
     class = "bard",
     subClassName = "College of Players"
-  },
---[[
-  MySubclass = {
-    modGuid = "GUID from your meta.lsx file",
-    suibClassGuid = "UUID from your CLassDescription",
-    class ="bard",
-    subClassName = "Localized Name of Subclass for sorting"
   }
-]] --
 }
 
 if subClasses ~= nil then
