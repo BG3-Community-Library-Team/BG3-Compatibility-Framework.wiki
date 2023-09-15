@@ -26,7 +26,7 @@ The Subclass Compatibility Framework is the way that the Community Library provi
 | Mod                          | Author         | Version | Notes |
 |------------------------------|----------------|---------|-------|
 | [Arcane Archer - Subclass](https://www.nexusmods.com/baldursgate3/mods/1747/) | [ShivasShadow](https://www.nexusmods.com/baldursgate3/users/94470308) | 1.0.0 ||
-| [Diamon's Mystic Manual Subclasses](https://www.nexusmods.com/baldursgate3/mods/1599)| [Backburner26](https://www.nexusmods.com/baldursgate3/users/19603604)| 1.0.0 |Currently requires installation of [War Magic](#wizard) due to a UUID collection between the two mods. |
+| [Diamon's Mystic Manual Subclasses](https://www.nexusmods.com/baldursgate3/mods/1599)| [Backburner26](https://www.nexusmods.com/baldursgate3/users/19603604)| 1.0.0 ||
 | [Marksman](https://www.nexusmods.com/baldursgate3/mods/1278)| [afftor](https://www.nexusmods.com/baldursgate3/users/968899)         | 1.0.0 ||
 | [Rune Knight - Subclass](https://www.nexusmods.com/baldursgate3/mods/2029/) | [ShivasShadow](https://www.nexusmods.com/baldursgate3/users/94470308) | 1.1.0 ||
 | [Samurai Fighter Subclass](https://www.nexusmods.com/baldursgate3/mods/2245) | [Bonnaventura](https://www.nexusmods.com/baldursgate3/users/16769929) | 2.0.1 (Unreleased) ||
@@ -70,4 +70,4 @@ The Subclass Compatibility Framework is the way that the Community Library provi
 |------------------------------|----------------|---------|-------|
 | [Bladesinger](https://www.nexusmods.com/baldursgate3/mods/279)| [DiZ91891](https://www.nexusmods.com/baldursgate3/users/57776731)        | 1.0.0 ||
 | [Sorcery](https://www.nexusmods.com/baldursgate3/mods/446)| [fmsette](https://www.nexusmods.com/baldursgate3/users/129362963)        | 1.0.0 ||
-| [War Magic](https://www.nexusmods.com/baldursgate3/mods/924)| [fierrof](https://www.nexusmods.com/baldursgate3/users/466538)        | 1.0.0 | Currently requires installation of [Diamon's Mystic Manual Subclasses](#fighter) due to a UUID collision between the two mods.|
+| [War Magic](https://www.nexusmods.com/baldursgate3/mods/924)| [fierrof](https://www.nexusmods.com/baldursgate3/users/466538)        | 1.0.0 | |
