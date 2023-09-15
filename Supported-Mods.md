@@ -29,7 +29,7 @@ The Subclass Compatibility Framework is the way that the Community Library provi
 | [Diamon's Mystic Manual Subclasses](https://www.nexusmods.com/baldursgate3/mods/1599)| [Backburner26](https://www.nexusmods.com/baldursgate3/users/19603604)| 1.0.0 ||
 | [Marksman](https://www.nexusmods.com/baldursgate3/mods/1278)| [afftor](https://www.nexusmods.com/baldursgate3/users/968899)         | 1.0.0 ||
 | [Rune Knight - Subclass](https://www.nexusmods.com/baldursgate3/mods/2029/) | [ShivasShadow](https://www.nexusmods.com/baldursgate3/users/94470308) | 1.1.0 ||
-| [Samurai Fighter Subclass](https://www.nexusmods.com/baldursgate3/mods/2245) | [Bonnaventura](https://www.nexusmods.com/baldursgate3/users/16769929) | 2.0.1 (Unreleased) ||
+| [Samurai Fighter Subclass](https://www.nexusmods.com/baldursgate3/mods/2245) | [Bonnaventura](https://www.nexusmods.com/baldursgate3/users/16769929) | 2.0.1 ||
 
 ### Monk
 | Mod                          | Author         | Version |
