@@ -4,7 +4,7 @@ The Subclass Compatibility Framework is the way that the Community Library provi
 ## Supported Subclasses
 
 ### Bard
-| Mod                          | Author         | Version | Integrated? | API? | Notes |
+| Mod                        | Author         | Version | Integrated? | API? | Notes |
 |------------------------------|----------------|---------|-------------|------|-------|
 | [College of Glamour](https://www.nexusmods.com/baldursgate3/mods/741)| [Bonebreaker687](https://www.nexusmods.com/baldursgate3/users/9228502)         | 1.0.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> | Support Integrated into SCF |
 | [College of Players](https://www.nexusmods.com/baldursgate3/mods/909)| [DroZzhat](https://www.nexusmods.com/baldursgate3/users/172568)        | 1.1.0 |  <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> | Support Integrated into SCF |
