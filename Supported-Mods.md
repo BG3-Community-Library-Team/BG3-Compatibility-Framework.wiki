@@ -55,7 +55,8 @@ The Subclass Compatibility Framework is the way that the Community Library provi
 ### Sorcerer
 | Mod                          | Author         | Version |
 |------------------------------|----------------|---------|
-| [Shadow Sorcery](https://www.nexusmods.com/baldursgate3/mods/923)| [Baaleos](https://www.nexusmods.com/baldursgate3/users/1111397)   | 1.0.0 
+| [Shadow Sorcery](https://www.nexusmods.com/baldursgate3/mods/923)| [Baaleos](https://www.nexusmods.com/baldursgate3/users/1111397)   | 1.0.0 |
+| [Stone Sorcery](https://www.nexusmods.com/baldursgate3/mods/2274)| [CodyAbode](https://www.nexusmods.com/baldursgate3/users/5334115)  | 2.1.0 (Unreleased) |
 
 ### Warlock
 | Mod                          | Author         | Version |
