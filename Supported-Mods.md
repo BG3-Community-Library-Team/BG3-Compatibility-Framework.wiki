@@ -53,6 +53,7 @@ Integrated means that the Framework handles the mod entirely, while API means th
 | [Mastermind](https://www.nexusmods.com/baldursgate3/mods/1611)| [Kingdomyoshi](https://www.nexusmods.com/baldursgate3/users/27186944)   | 1.0.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
 | [Rogues Extra](https://www.nexusmods.com/baldursgate3/mods/189)| [lostsoulman](https://www.nexusmods.com/baldursgate3/users/55895062)   | 1.0.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
 | [Swashbuckler](https://www.nexusmods.com/baldursgate3/mods/507)| [wesslen](https://www.nexusmods.com/baldursgate3/users/89809)   | 1.0.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
+| [Shadowdancer](https://www.nexusmods.com/baldursgate3/mods/2315/?tab=description&jump_to_comment=127997538)| [AdamMasher](https://www.nexusmods.com/baldursgate3/users/164400653)   | 1.0.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
 
 ### Sorcerer
 | Mod                          | Author         | Version | Integrated? | API? | Notes |
@@ -72,5 +73,6 @@ Integrated means that the Framework handles the mod entirely, while API means th
 | Mod                          | Author         | Version | Integrated? | API? | Notes |
 |------------------------------|----------------|---------|-------------|------|-------|
 | [Bladesinger](https://www.nexusmods.com/baldursgate3/mods/279)| [DiZ91891](https://www.nexusmods.com/baldursgate3/users/57776731)        | 1.0.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
+| [Graviturgy Magic](https://www.nexusmods.com/baldursgate3/mods/484)| [havsglimt](https://www.nexusmods.com/baldursgate3/users/77184368)        | 1.0.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
 | [Sorcery](https://www.nexusmods.com/baldursgate3/mods/446)| [fmsette](https://www.nexusmods.com/baldursgate3/users/129362963)        | 1.0.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
 | [War Magic](https://www.nexusmods.com/baldursgate3/mods/924)| [fierrof](https://www.nexusmods.com/baldursgate3/users/466538)        | 1.0.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
