@@ -36,4 +36,4 @@ Api.InsertClass("druid", "95322dde-349a-4101-964f-9aa46abd890b")
 
 ***`className`:*** An all-lower-case string representation of your class. Ex. `artificer`. This value will be referenced in the `class` field for `InsertSubClasses`.
 
-***`classGuid`:*** The `UUID` defined in `ClassDescriptions.lsx` for your Class.
+***`classGuid`:*** The `UUID` defined for the subclass-level Progression in `Progressions.lsx` for your Class.
