@@ -59,7 +59,7 @@ Now you're all done! Be sure your mod loads earlier than `SubclassCompatibilityF
 
 If you'd rather use the integrated support method, you only need to add a small amount of code to the `ClassClassName.lua` file: 
 
-1. `SubclassCompatibilityFramework/Mods/SubclassCompatibilityFramework/ScriptExtender/Lua/SubclassSupport/ClassCLASSNAME.lua`
+- `SubclassCompatibilityFramework/Mods/SubclassCompatibilityFramework/ScriptExtender/Lua/SubclassSupport/ClassCLASSNAME.lua`
 
 #### Setting up a branch
 - Be sure to set up a branch for this, with a descriptive name:
