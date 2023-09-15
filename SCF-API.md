@@ -1,0 +1,39 @@
+# About
+The Subclass Compatibility Framework provides an API to allow for other mods to use its features.
+
+Currently, there are two functions:
+
+### Api.InsertSubClasses
+
+`InsertSubClasses` provides Subclass Compatibility Framework support for individual subclasses. It takes in a table of objects, each containing 3-4 values: `modGuid`, `subClassGuid`, `class`, and `subClassName`. You will also want to change the `AuthorSubclass` variable name.
+
+```lua
+  local subClasses = {
+    AuthorSubclass = {
+      modGuid = "your-mods-uuid-in-metalsx",
+      subClassGuid = "your-subclass-class-description-uuid",
+      class = "lowercase parent class name",
+      subClassName = "English-localized name for your class (Optional)"
+    }
+  }
+```
+
+***`AuthorSubclass`:*** Replace this with your username and the name of the subclass. Example: `FeriatHexblade`. These can be shortened.
+
+***`modGuid`:*** Change the value to your Mod's `UUID` as defined in `meta.lsx`.
+
+***`subClassGuid`:*** Change the value to your Subclasses `UUID` as defined in `ClassDescriptions.lsx`.
+
+***`class`:*** Change this to the lower-case name of your classes Parent class. This will typically be one of the following: `barbarian`, `bard`, `cleric`, `druid`, `fighter`, `monk`, `paladin`, `ranger`, `rogue`, `sorcerer`, `warlock`, `wizard`.
+
+### Api.InsertClass
+
+`InsertClass` allows a custom class to be supported by `InsertSubClasses`' `class` value. This is not needed for the base game classes, however if you want to support custom subclasses for your custom class, you would use this. It takes in two values: `className` and `classGuid`.
+
+```lua
+Api.InsertClass("druid", "95322dde-349a-4101-964f-9aa46abd890b")
+```
+
+***`className`:*** An all-lower-case string representation of your class. Ex. `artificer`. This value will be referenced in the `class` field for `InsertSubClasses`.
+
+***`classGuid`:*** The `UUID` defined in `ClassDescriptions.lsx` for your Class.
