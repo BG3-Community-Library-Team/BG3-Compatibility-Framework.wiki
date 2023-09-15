@@ -12,6 +12,7 @@ Using the API is by far the easiest approach, and has many benefits:
 - No need to wait for an update to the SCF Update for compatibility to work
 - Many mods and mod requirements are already using the Script Extender, so you don't need to worry about "Yet another requirement"
 - SCF support for your mod is entirely under your control - if you make any changes to your Subclass or Mod's UUID, you only need to update them within your mod. 
+- The use of SCF is optional - your users don't need to install the SCF, as the Support function won't be triggered unless the Subclass Compatibility Framework is installed
 
 For those that wish not to use the Script Extender in their mod, we'll be keeping Integrated support available, as outlined under [Integrating Support into SCF](#integrating-support-into-scf). As mods switch over to using SCF API, we'll phase out their entries in our codebase's integrated support.
 
