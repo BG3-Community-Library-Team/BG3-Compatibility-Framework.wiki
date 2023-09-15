@@ -2,7 +2,61 @@
 
 ## Getting Started
 
-The Subclass Compatibility Framework makes it easy to make your Subclass compatible with other Subclass mods. You only need to add a small amount of code to the `ClassClassName.lua` file: 
+The Subclass Compatibility Framework(SCF) makes it easy to make your Subclass compatible with other Subclass mods. There are two options:
+
+1. Utilizing the Subclass Compatibility Framework's Exposed API
+2. Integrating Support into the Subclass Compatibility Framework
+
+Using the API is by far the easiest approach, and has many benefits:
+- No need to make Pull Requests to the SCF
+- No need to wait for an update to the SCF Update for compatibility to work
+- Many mods and mod requirements are already using the Script Extender, so you don't need to worry about "Yet another requirement"
+- SCF support for your mod is entirely under your control - if you make any changes to your Subclass or Mod's UUID, you only need to update them within your mod. 
+
+For those that wish not to use the Script Extender in their mod, we'll be keeping Integrated support available, as outlined under [Integrating Support into SCF](#integrating-support-into-scf). As mods switch over to using SCF API, we'll phase out their entries in our codebase's integrated support.
+
+## Utilizing SCF API
+
+To use the SCF's API, be sure you have your mod [set up for the Script Extender](https://github.com/Norbyte/bg3se/blob/1e5009ea8bb619341bf394543bcfdb3c9ffe3a9f/API.md#getting-started), and then simply paste this into your `BootstrapServer.lua` file:
+
+```lua
+if Ext.Mod.IsModLoaded("67fbbd53-7c7d-4cfa-9409-6d737b4d92a9") then
+  local subClasses = {
+    AuthorSubclass = {
+      modGuid = "your-mods-uuid-in-metalsx",
+      subClassGuid = "your-subclass-class-description-uuid",
+      class = "lowercase parent class name",
+      subClassName = "English-localized name for your class (Optional)"
+    }
+  }
+
+  local function OnSessionLoaded()
+    Mods.SubclassCompatibilityFramework = Mods.SubclassCompatibilityFramework or {}
+    Mods.SubclassCompatibilityFramework.API = Mods.SubclassCompatibilityFramework.Api or {}
+    Mods.SubclassCompatibilityFramework.API.InsertSubClasses(subClasses)
+  end
+
+  Ext.Events.SessionLoaded:Subscribe(OnSessionLoaded)
+end
+```
+
+What this does is, it checks if the SCF is installed by your user. If it is, it builds an object containing your Mod's UUID, your Subclass' UUID, the Parent Class, and a localized version of your Classes name. You'll need to make 4 changes here:
+
+***`AuthorSubclass`:*** Replace this with your username and the name of the subclass. Example: `FeriatHexblade`. These can be shortened.
+
+***`modGuid`:*** Change the value to your Mod's `UUID` as defined in `meta.lsx`.
+
+***`subClassGuid`:*** Change the value to your Subclasses `UUID` as defined in `ClassDescriptions.lsx`.
+
+***`class`:*** Change this to the lower-case name of your classes Parent class. This will typically be one of the following: `barbarian`, `bard`, `cleric`, `druid`, `fighter`, `monk`, `paladin`, `ranger`, `rogue`, `sorcerer`, `warlock`, `wizard`.
+
+***`subClassName `:*** This field is optional. It will be used for a future sorting feature. Change the value to the English-localized name for your subclass.
+
+Now you're all done! Be sure your mod loads earlier than `SubclassCompatibilityFramework`. 
+
+## Integrating Support into SCF
+
+You only need to add a small amount of code to the `ClassClassName.lua` file: 
 
 1. `SubclassCompatibilityFramework/Mods/SubclassCompatibilityFramework/ScriptExtender/Lua/SubclassSupport/ClassCLASSNAME.lua`
 
