@@ -66,8 +66,8 @@ The Subclass Compatibility Framework is the way that the Community Library provi
 | [The Raven Queen](https://www.nexusmods.com/baldursgate3/mods/1895)| [GladoffelLp](https://www.nexusmods.com/baldursgate3/users/53077816) | 1.1.0 |
 
 ### Wizard
-| Mod                          | Author         | Version |
-|------------------------------|----------------|---------|
-| [Bladesinger](https://www.nexusmods.com/baldursgate3/mods/279)| [DiZ91891](https://www.nexusmods.com/baldursgate3/users/57776731)        | 1.0.0 |
-| [Sorcery](https://www.nexusmods.com/baldursgate3/mods/446)| [fmsette](https://www.nexusmods.com/baldursgate3/users/129362963)        | 1.0.0 |
-| [War Magic](https://www.nexusmods.com/baldursgate3/mods/924)| [fierrof](https://www.nexusmods.com/baldursgate3/users/466538)        | 1.0.0 |
+| Mod                          | Author         | Version | Notes |
+|------------------------------|----------------|---------|-------|
+| [Bladesinger](https://www.nexusmods.com/baldursgate3/mods/279)| [DiZ91891](https://www.nexusmods.com/baldursgate3/users/57776731)        | 1.0.0 ||
+| [Sorcery](https://www.nexusmods.com/baldursgate3/mods/446)| [fmsette](https://www.nexusmods.com/baldursgate3/users/129362963)        | 1.0.0 ||
+| [War Magic](https://www.nexusmods.com/baldursgate3/mods/924)| [fierrof](https://www.nexusmods.com/baldursgate3/users/466538)        | 1.0.0 | Currently requires installation of [Diamon's Mystic Manual Subclasses](#fighter) due to a UUID collision between the two mods.|
