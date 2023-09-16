@@ -8,7 +8,7 @@ Integrated means that the Framework handles the mod entirely, while API means th
 ### Barbarian
 | Mod                        | Author         | Version | Integrated? | API? | Notes |
 |------------------------------|----------------|---------|-------------|------|-------|
-| [Path of the Giant](https://www.nexusmods.com/baldursgate3/mods/1806)| [Sewinlife](https://www.nexusmods.com/baldursgate3/users/5152522)         | 1.0.0 | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [X] </li></ul> |  |
+| [Path of the Giant](https://www.nexusmods.com/baldursgate3/mods/1806)| [Sewinlife](https://www.nexusmods.com/baldursgate3/users/5152522)         | 2.1.0 | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [X] </li></ul> | Supported in 0.0.0.16+ |
 
 ### Bard
 | Mod                        | Author         | Version | Integrated? | API? | Notes |
