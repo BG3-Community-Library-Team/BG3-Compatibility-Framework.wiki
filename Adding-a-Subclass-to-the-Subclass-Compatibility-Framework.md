@@ -18,7 +18,7 @@ For those that wish not to use the Script Extender in their mod, we'll be keepin
 
 ## Utilizing SCF API
 
-To use the SCF's API, be sure you have your mod [set up for the Script Extender](https://github.com/Norbyte/bg3se/blob/1e5009ea8bb619341bf394543bcfdb3c9ffe3a9f/API.md#getting-started), and then simply paste this into your `BootstrapServer.lua` file:
+To use the SCF's API, be sure you have your mod [set up for the Script Extender](https://github.com/Norbyte/bg3se/blob/1e5009ea8bb619341bf394543bcfdb3c9ffe3a9f/API.md#getting-started), and then simply paste this into your `BootstrapServer.lua` and `BoostrapClient.lua` files:
 
 ```lua
 if Ext.Mod.IsModLoaded("67fbbd53-7c7d-4cfa-9409-6d737b4d92a9") then
