@@ -8,7 +8,7 @@ Integrated means that the Framework handles the mod entirely, while API means th
 ### Barbarian
 | Mod                        | Author         | Version | Integrated? | API? | Notes |
 |------------------------------|----------------|---------|-------------|------|-------|
-| [Path of the Giant](https://www.nexusmods.com/baldursgate3/mods/1806)| [Sewinlife](https://www.nexusmods.com/baldursgate3/users/5152522)         | 2.1.0 | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [X] </li></ul> | Supported in 0.0.0.16+ |
+| [Path of the Giant](https://www.nexusmods.com/baldursgate3/mods/1806)| [Sewinlife](https://www.nexusmods.com/baldursgate3/users/5152522)         | 2.1.0+ (API) | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [X] </li></ul> | Supported in 0.0.0.16+ |
 
 ### Bard
 | Mod                        | Author         | Version | Integrated? | API? | Notes |
@@ -43,7 +43,7 @@ Integrated means that the Framework handles the mod entirely, while API means th
 |------------------------------|----------------|---------|-------------|------|-------|
 | [Way of the Drunken Master](https://www.nexusmods.com/baldursgate3/mods/1832) | [JohnnyTheSneeder](https://www.nexusmods.com/baldursgate3/users/188742234) | 1.0.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
 | [Way of Kensei](https://www.nexusmods.com/baldursgate3/mods/1330)| [YuukaYunna](https://www.nexusmods.com/baldursgate3/users/45490107)     | 1.0.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
-| [Zefodias' Kensei](https://www.nexusmods.com/baldursgate3/mods/2252)| [zefodias](https://www.nexusmods.com/baldursgate3/users/2683744)     | 2.1.0+ | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [x] </li></ul> | Should be working fully in v. 1.3+ |
+| [Zefodias' Kensei](https://www.nexusmods.com/baldursgate3/mods/2252)| [zefodias](https://www.nexusmods.com/baldursgate3/users/2683744)     | 2.1.0+ (API) | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [x] </li></ul> | Should be working fully in v. 1.3+ |
 | [Way of Mercy](https://www.nexusmods.com/baldursgate3/mods/1749)| [PlatypusVenom](https://www.nexusmods.com/users/159098228)   | 1.0.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
 | [Way of the Sun Soul](https://www.nexusmods.com/baldursgate3/mods/1467)| [Kingdomyoshi](https://www.nexusmods.com/baldursgate3/users/27186944)   | 1.0.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
 
