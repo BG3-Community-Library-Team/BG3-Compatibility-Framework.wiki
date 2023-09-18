@@ -57,7 +57,7 @@ Integrated means that the Framework handles the mod entirely, while API means th
 | Mod                          | Author         | Version | Integrated? | API? | Notes |
 |------------------------------|----------------|---------|-------------|------|-------|
 | [Arcane Archer - Subclass](https://www.nexusmods.com/baldursgate3/mods/1747/) | [ShivasShadow](https://www.nexusmods.com/baldursgate3/users/94470308) | 1.0.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
-| [Toxicologist - Ranger Subclass](https://www.nexusmods.com/baldursgate3/mods/2306) | [Nitreaux](https://www.nexusmods.com/baldursgate3/users/93135443) | 1.1.0 | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [ X ] </li></ul> |  |
+| [Toxicologist - Ranger Subclass](https://www.nexusmods.com/baldursgate3/mods/2306) | [Nitreaux](https://www.nexusmods.com/baldursgate3/users/93135443) | 1.1.0 | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [X] </li></ul> |  |
 
 ### Rogue
 | Mod                          | Author         | Version | Integrated? | API? | Notes |
