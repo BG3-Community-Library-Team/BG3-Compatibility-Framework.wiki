@@ -26,7 +26,7 @@ if Ext.Mod.IsModLoaded("67fbbd53-7c7d-4cfa-9409-6d737b4d92a9") then
     AuthorSubclass = {
       modGuid = "your-mods-uuid-in-metalsx",
       subClassGuid = "your-subclass-class-description-uuid",
-      class = "lowercase parent class name or parent class uuid",
+      class = "lowercase parent class name or uuid of the progression where you get the subclass choice",
       subClassName = "English-localized name for your class (Optional)"
     }
   }
@@ -49,7 +49,7 @@ What this does is, it checks if the SCF is installed by your user. If it is, it 
 
 ***`subClassGuid`:*** Change the value to your Subclasses `UUID` as defined in `ClassDescriptions.lsx`.
 
-***`class`:*** This can be two things:
+***`class`:*** This can be one of two things:
 1. The lower-case name of your classes Parent class. This will typically be one of the following: `barbarian`, `bard`, `cleric`, `druid`, `fighter`, `monk`, `paladin`, `ranger`, `rogue`, `sorcerer`, `warlock`, `wizard`.
 2. The UUID of the Progression at which the subclass options for the parent class become available.
 ***`subClassName `:*** This field is optional. It will be used for a future sorting feature. Change the value to the English-localized name for your subclass.
