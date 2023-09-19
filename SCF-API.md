@@ -1,7 +1,7 @@
 # About
 The Subclass Compatibility Framework provides an API to allow for other mods to use its features.
 
-Currently, there are two functions:
+Currently, there are three functions:
 
 ### Api.InsertSubClasses
 
@@ -24,7 +24,11 @@ Currently, there are two functions:
 
 ***`subClassGuid`:*** Change the value to your Subclasses `UUID` as defined in `ClassDescriptions.lsx`.
 
-***`class`:*** Change this to the lower-case name of your classes Parent class. This will typically be one of the following: `barbarian`, `bard`, `cleric`, `druid`, `fighter`, `monk`, `paladin`, `ranger`, `rogue`, `sorcerer`, `warlock`, `wizard`.
+***`class`:*** This can be one of two things:
+1. The lower-case name of your classes Parent class. This will typically be one of the following: `barbarian`, `bard`, `cleric`, `druid`, `fighter`, `monk`, `paladin`, `ranger`, `rogue`, `sorcerer`, `warlock`, `wizard`.
+2. The UUID of the Progression at which the subclass options for the parent class become available.
+
+***`subClassName `:*** This field is optional. It will be used for a future sorting feature. Change the value to the English-localized name for your subclass.
 
 ### Api.InsertClass
 
@@ -34,6 +38,13 @@ Currently, there are two functions:
 Api.InsertClass("druid", "95322dde-349a-4101-964f-9aa46abd890b")
 ```
 
-***`className`:*** An all-lower-case string representation of your class. Ex. `artificer`. This value will be referenced in the `class` field for `InsertSubClasses`.
+***`className`:*** This can be one of two things:
+
+1. An all-lower-case string representation of your class. Ex. `artificer`. This value will be referenced in the `class` field for `InsertSubClasses`.
+2. The UUID of the Progression at which the subclass options for the parent class become available.
 
 ***`classGuid`:*** The `UUID` defined for the subclass-level Progression in `Progressions.lsx` for your Class.
+
+### Api.InsertLevelOneProgression
+
+`InsertLevelOneProgression` works identically to the above, but inserts the data into a bucket specific to the Multiclass variation progression that exists for classes at which you choose your subclass at level 1. Be sure to call this using the same `className` field you used for your `InsertClass` call.
