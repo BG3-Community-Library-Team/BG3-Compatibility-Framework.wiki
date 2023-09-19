@@ -52,6 +52,7 @@ What this does is, it checks if the SCF is installed by your user. If it is, it 
 ***`class`:*** This can be one of two things:
 1. The lower-case name of your classes Parent class. This will typically be one of the following: `barbarian`, `bard`, `cleric`, `druid`, `fighter`, `monk`, `paladin`, `ranger`, `rogue`, `sorcerer`, `warlock`, `wizard`.
 2. The UUID of the Progression at which the subclass options for the parent class become available.
+
 ***`subClassName `:*** This field is optional. It will be used for a future sorting feature. Change the value to the English-localized name for your subclass.
 
 Now you're all done! Be sure your mod loads earlier than `SubclassCompatibilityFramework`. 
