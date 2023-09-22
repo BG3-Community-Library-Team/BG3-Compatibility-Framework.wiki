@@ -10,7 +10,7 @@ This will require a specific object, which will contain information on your ***M
 This is a template for what the object _can_ contain (it will not contain every value present):
 ```lua
 SelectorTemplate = {
-  ModGuid = "",                     -- UUID of provider mod
+  modGuid = "",                     -- UUID of provider mod
   TargetProgression = "",           -- UUID of progression
   Function = "",                    -- SelectSpells, AddSpells, SelectSkills, SelectAbilityBonus, SelectEquipment, SelectSkillsExpertise, SelectPassives"
   Overwrite = "0 or 1",             -- 0 is additive. 1 Overwrite's what's in the Selector entirely. Generally you'll want 0.
@@ -38,7 +38,7 @@ To use this, you would do the following:
 if Ext.Mod.IsModLoaded("67fbbd53-7c7d-4cfa-9409-6d737b4d92a9") then
     local selectors = {
         {
-            ModGuid = "meta.lsx UUID value",
+           mdGuid = "meta.lsx UUID value",
             TargetProgression = "UUID of specific Progression",
             Function = "SelectEquipment",
             Overwrite = "0",
@@ -76,7 +76,7 @@ To insert SelectSpells(), you would create this object:
 ```lua
 Selectors = {
   DescriptiveSelectorName = {
-    ModGuid = "UUID OF YOUR MOD",
+    modGuid = "UUID OF YOUR MOD",
     TargetProgression = "UUID OF PROGRESSION",
     Function = "SelectSpells",
     Overwrite = "0",
@@ -100,7 +100,7 @@ To insert AddSpells(), you would create this object:
 ```lua
 Selectors = {
   DescriptiveSelectorName = {
-    ModGuid = "UUID OF YOUR MOD",
+    modGuid = "UUID OF YOUR MOD",
     TargetProgression = "UUID OF PROGRESSION",
     Function = "AddSpells",
     Overwrite = "0",
@@ -122,7 +122,7 @@ To insert SelectPassives() or SelectEquipment(), you would create this object:
 ```lua
 Selectors = {
   DescriptiveSelectorName = {
-    ModGuid = "UUID OF YOUR MOD",
+    modGuid = "UUID OF YOUR MOD",
     TargetProgression = "UUID OF PROGRESSION",
     Function = "SelectPassives or SelectEquipment",
     Overwrite = "0",
@@ -141,7 +141,7 @@ To insert SelectAbilityBonus(), you would create this object:
 ```lua
 Selectors = {
   DescriptiveSelectorName = {
-    ModGuid = "UUID OF YOUR MOD",
+    modGuid = "UUID OF YOUR MOD",
     TargetProgression = "UUID OF PROGRESSION",
     Function = "SelectAbilityBonus",
     Overwrite = "0",
@@ -163,7 +163,7 @@ To insert SelectSkills(), you would create this object:
 ```lua
 Selectors = {
   DescriptiveSelectorName = {
-    ModGuid = "UUID OF YOUR MOD",
+    modGuid = "UUID OF YOUR MOD",
     TargetProgression = "UUID OF PROGRESSION",
     Function = "SelectSkills",
     Overwrite = "0",
@@ -182,7 +182,7 @@ To insert SelectSkillsExpertise(), you would create this object:
 ```lua
 Selectors = {
   DescriptiveSelectorName = {
-    ModGuid = "UUID OF YOUR MOD",
+    modGuid = "UUID OF YOUR MOD",
     TargetProgression = "UUID OF PROGRESSION",
     Function = "SelectSkillsExpertise",
     Overwrite = "0",
