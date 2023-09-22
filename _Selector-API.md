@@ -1,0 +1,197 @@
+## Introducing Selector Compatibility
+
+The Compatibility Framework contains an API Endpoint to insert Selectors, allowing further compatibility among mods that deal with Progressions.
+
+## API Usage
+***`Api.InsertSelectors`***
+
+This will require a specific object, which will contain information on your ***Mod's UUID***, the ***Target Progression's UUID***, The type of ***Function*** you want to use, whether you want to ***Overwrite*** the existing selector (not currently functional), and the ***Parameters*** needed for your Selector.
+
+This is a template for what the object _can_ contain (it will not contain every value present):
+```lua
+SelectorTemplate = {
+  ModGuid = "",                     -- UUID of provider mod
+  TargetProgression = "",           -- UUID of progression
+  Function = "",                    -- SelectSpells, AddSpells, SelectSkills, SelectAbilityBonus, SelectEquipment, SelectSkillsExpertise, SelectPassives"
+  Overwrite = "0 or 1",             -- 0 is additive. 1 Overwrite's what's in the Selector entirely. Generally you'll want 0.
+  Params = {
+    Guid = "",                      -- Used in All
+    Amount = "",                    -- Used in All but AddSpells (?)
+    Arg3 = "",                      -- Used in SelectSpells and AddSpells for amount Prepared, also in SelectSkills as a boolean defaulting to true for unknown reasons. and SelectPassives/Equipment in a way that looks kind of like a SelectorId
+    Arg4 = "",                      -- Used in SelectSkillsExpertise, but not actually used anywhere so idk
+    SelectorId = "BardCantrip",     -- SelectSpells
+    CastingAbility = "",            -- Used in Select Spells, AddSpells
+    ActionResource = "",            -- UUID representation, used in Select Spells, AddSpells
+    PrepareType = "AlwaysPrepared", -- Used in SelectSpells, AddSpells. Values: Default, AlwaysPrepared
+    CooldownType = "UntilRest",     -- Used in SelectSpells, AddSpells. Values: Default, UntilRest
+    BonusType = "AbilityBonus",     -- Used in SelectAbilityBonus
+    Amounts = {
+      2, 1                          -- Used in SelectAbilityBonus, maps to the amounts you get to add to each option
+    }
+  }
+}
+``` 
+
+## Drop-In Template
+To use this, you would do the following:
+```lua
+if Ext.Mod.IsModLoaded("67fbbd53-7c7d-4cfa-9409-6d737b4d92a9") then
+    local selectors = {
+        {
+            ModGuid = "meta.lsx UUID value",
+            TargetProgression = "UUID of specific Progression",
+            Function = "SelectEquipment",
+            Overwrite = "0",
+            Params = {
+                UUID = "Equipment Set UUID",
+                Amount = "Number of selections available from set",
+                SelectorId = "SelectorId Value from your DefaultValues/Equipment.lsx"
+            }
+        },
+    }
+
+    local function OnSessionLoaded()
+        Mods.SubclassCompatibilityFramework = Mods.SubclassCompatibilityFramework or {}
+        Mods.SubclassCompatibilityFramework.API = Mods.SubclassCompatibilityFramework.Api or {}
+        Mods.SubclassCompatibilityFramework.API.InsertSelectors(selectors)
+    end
+    Ext.Events.SessionLoaded:Subscribe(OnSessionLoaded)
+end
+```
+
+This example is for `SelectEquipment`. Just replace the selector with your own based on the below example objects. 
+
+Here's a breakdown of what it's doing:
+
+1. Checks if SCF is loaded, and if so, defines Selectors object.
+2. Creates a function `OnSessionLoaded()`, which calls the SCF's `InsertSelector()` API Endpoint and passes through the Selectors object.
+3. Calls `OnSessionLoaded()` once a game has begun.
+
+## Sample Objects
+There are a few different types of selectors. These sample objects will help you build out your Selector.
+
+### SelectSpells
+To insert SelectSpells(), you would create this object:
+
+```lua
+Selectors = {
+  DescriptiveSelectorName = {
+    ModGuid = "UUID OF YOUR MOD",
+    TargetProgression = "UUID OF PROGRESSION",
+    Function = "SelectSpells",
+    Overwrite = "0",
+    Params = {
+      Guid = "SpellList Entry UUID",
+      Amount = "Number of selections available, defaults to 1",
+      Prepared = "Number of spells that can be prepared, defaults to 0",
+      SelectorId = "(Optional), SelectorId value of `DefaultValue/Spells.lsx`",
+      CastingAbility = "(Optional), Name of Attribute you'll use to cast with",
+      ActionResource = "(Optional), UUID of Action Resource you'll use to cast the spells",
+      PrepareType = "(Optional), AlwaysPrepared or Default (defaults to Default)",
+      CooldownType = "(Optional), UntilRest or Default (defaults to Default)"
+    }
+  }
+}
+```
+
+### AddSpells
+To insert AddSpells(), you would create this object:
+
+```lua
+Selectors = {
+  DescriptiveSelectorName = {
+    ModGuid = "UUID OF YOUR MOD",
+    TargetProgression = "UUID OF PROGRESSION",
+    Function = "AddSpells",
+    Overwrite = "0",
+    Params = {
+      Guid = "SpellList Entry UUID",
+      SelectorId = "(Optional), SelectorId value of `DefaultValue/Spells.lsx`",
+      CastingAbility = "(Optional), Name of Attribute you'll use to cast with",
+      ActionResource = "(Optional), UUID of Action Resource you'll use to cast the spells",
+      PrepareType = "(Optional), AlwaysPrepared or Default (defaults to Default)",
+      CooldownType = "(Optional), UntilRest or Default (defaults to Default)"
+    }
+  }
+}
+```
+
+### SelectPassives/SelectEquipment
+To insert SelectPassives() or SelectEquipment(), you would create this object:
+
+```lua
+Selectors = {
+  DescriptiveSelectorName = {
+    ModGuid = "UUID OF YOUR MOD",
+    TargetProgression = "UUID OF PROGRESSION",
+    Function = "SelectPassives or SelectEquipment",
+    Overwrite = "0",
+    Params = {
+      Guid = "PassiveList/EquipmentList Entry UUID",
+      Amount = "Number of selections available",
+      SelectorId = "(Optional), SelectorId value of DefaultValue/Equipment.lsx or DefaultValue/Passives.lsx"
+    }
+  }
+}
+```
+
+### SelectAbilityBonus
+To insert SelectAbilityBonus(), you would create this object:
+
+```lua
+Selectors = {
+  DescriptiveSelectorName = {
+    ModGuid = "UUID OF YOUR MOD",
+    TargetProgression = "UUID OF PROGRESSION",
+    Function = "SelectAbilityBonus",
+    Overwrite = "0",
+    Params = {
+      Guid = "AbilityList Entry UUID",
+      Amount = "Number of selections available, defaults to 0",
+      BonusType= "AbilityBonus",
+      Amounts= {
+        "Number of first selection, defaults to 2", "Number of second selection, defaults to 1", ...
+      }
+    }
+  }
+}
+```
+
+### SelectSkills
+To insert SelectSkills(), you would create this object:
+
+```lua
+Selectors = {
+  DescriptiveSelectorName = {
+    ModGuid = "UUID OF YOUR MOD",
+    TargetProgression = "UUID OF PROGRESSION",
+    Function = "SelectSkills",
+    Overwrite = "0",
+    Params = {
+      Guid = "SkillList Entry UUID",
+      Amount = "Number of selections available, default to 0",
+      SelectorId= "(Optional) SelectorId value of DefaultValue/Skills.lsx",
+    }
+  }
+}
+```
+
+### SelectSkillsExpertise
+To insert SelectSkillsExpertise(), you would create this object:
+
+```lua
+Selectors = {
+  DescriptiveSelectorName = {
+    ModGuid = "UUID OF YOUR MOD",
+    TargetProgression = "UUID OF PROGRESSION",
+    Function = "SelectSkillsExpertise",
+    Overwrite = "0",
+    Params = {
+      Guid = "SkillList Entry UUID",
+      Amount = "Number of selections available, default to 0",
+      SelectorId= "(Optional) I have no clue. It's a Boolean though. Defaults to true.",
+      Arg4 = "(Optional) I have no clue, sorry. Not handled in any of the files, but ScriptExtender picks it up, so worth mentioning here."
+    }
+  }
+}
+```
