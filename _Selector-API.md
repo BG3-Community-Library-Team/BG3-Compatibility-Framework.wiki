@@ -1,4 +1,4 @@
-## Introducing Selector Compatibility
+## Selector Compatibility
 
 The Compatibility Framework contains an API Endpoint to insert Selectors, allowing further compatibility among mods that deal with Progressions.
 
