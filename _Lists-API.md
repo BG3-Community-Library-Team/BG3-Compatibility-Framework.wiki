@@ -43,3 +43,5 @@ if Ext.Mod.IsModLoaded("67fbbd53-7c7d-4cfa-9409-6d737b4d92a9") then
   Ext.Events.SessionLoaded:Subscribe(OnSessionLoaded)
 end
 ```
+
+This example uses the Shadar-Kai Spell List from Community Library, adding Target_HoldPerson and CL_Target_SkeletonFinger to the list.
