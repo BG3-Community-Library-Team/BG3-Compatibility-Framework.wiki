@@ -20,3 +20,26 @@ MyList = {
 }
 ```
 At this point, it doesn't appear that I can do much with Equipment Lists, Ability Lists, Color Definitions, or CampChestTemplates(all also types of Lists), but I'll be keeping an eye out for SE support of those resource types.
+
+An example of adding to the Spell Lists:
+
+```lua
+if Ext.Mod.IsModLoaded("67fbbd53-7c7d-4cfa-9409-6d737b4d92a9") then
+  local lists = {
+    ListAddition = {
+      modGuid = "396c5966-09b0-40a1-af3f-93a5e9ce71c0",
+      TargetList = "cdea5ca8-e43f-4830-a265-76fec11ab79a",
+      ListType = "SpellList",
+      ListItems = {
+        "Target_HoldPerson",
+        "CL_Target_SkeletonFinger",
+      }
+    },
+  }
+
+  local function OnSessionLoaded()
+    Mods.SubclassCompatibilityFramework.Api.InsertToList(lists)
+  end
+  Ext.Events.SessionLoaded:Subscribe(OnSessionLoaded)
+end
+```
