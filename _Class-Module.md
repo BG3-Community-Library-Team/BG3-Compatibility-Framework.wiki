@@ -1,6 +1,6 @@
 ### Api.InsertSubClasses
 
-`InsertSubClasses` provides Subclass Compatibility Framework support for individual subclasses. It takes in a table of objects, each containing 3-4 values: `modGuid`, `subClassGuid`, `class`, and `subClassName`. You will also want to change the `AuthorSubclass` variable name.
+`InsertSubClasses` provides Compatibility Framework support for individual subclasses. It takes in a table of objects, each containing 3-4 values: `modGuid`, `subClassGuid`, `class`, and `subClassName`. You will also want to change the `AuthorSubclass` variable name.
 
 ```lua
   local subClasses = {
