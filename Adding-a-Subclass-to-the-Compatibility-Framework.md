@@ -21,11 +21,14 @@ For those that wish not to use the Script Extender in their mod, we'll be keepin
 To use the CF's API, be sure you have your mod [set up for the Script Extender](https://github.com/Norbyte/bg3se/blob/1e5009ea8bb619341bf394543bcfdb3c9ffe3a9f/API.md#getting-started), and then simply paste this into your `BootstrapServer.lua` and `BoostrapClient.lua` files:
 
 ```lua
+modGuid = "your-mods-uuid-in-metalsx"
+subClassGuid = "your-subclasses-class-description-uuid
+
 if Ext.Mod.IsModLoaded("67fbbd53-7c7d-4cfa-9409-6d737b4d92a9") then
   local subClasses = {
     AuthorSubclass = {
-      modGuid = "your-mods-uuid-in-metalsx",
-      subClassGuid = "your-subclass-class-description-uuid",
+      modGuid = modGuid,
+      subClassGuid = subClassGuid,
       class = "lowercase parent class name or uuid of the progression where you get the subclass choice",
       subClassName = "English-localized name for your class (Optional)"
     }
@@ -41,7 +44,7 @@ end
 
 What this does is, it checks if the SCF is installed by your user. If it is, it builds an object containing your Mod's UUID, your Subclass' UUID, the Parent Class, and a localized version of your Classes name. You'll need to make 4 changes here:
 
-***`AuthorSubclass`:*** Replace this with your username and the name of the subclass. Example: `FeriatHexblade`. These can be shortened.
+***`AuthorSubclass`:*** Replace the part before the `=` with your username and the name of the subclass. Example: `FeriatHexblade`. These can be shortened.
 
 ***`modGuid`:*** Change the value to your Mod's `UUID` as defined in `meta.lsx`.
 
@@ -54,3 +57,24 @@ What this does is, it checks if the SCF is installed by your user. If it is, it 
 ***`subClassName `:*** This field is optional. It will be used for a future sorting feature. Change the value to the English-localized name for your subclass.
 
 Now you're all done! Be sure your mod loads earlier than `CompatibilityFramework`. 
+
+***Note***: If your mod has multiple subclasses within it, you'll want to add an additional object to your `subClasses` table, like so:
+
+```lua
+local subClasses = {
+    AuthorSubclassA = {
+      modGuid = modGuid,
+      subClassGuid = subClassAGuid,
+      class = "lowercase parent class name or uuid of the progression where you get the subclass choice",
+      subClassName = "English-localized name for your class (Optional)"
+    },
+    AuthorSubclassB = {
+      modGuid = modGuid,
+      subClassGuid = subClassBGuid,
+      class = "lowercase parent class name or uuid of the progression where you get the subclass choice",
+      subClassName = "English-localized name for your class (Optional)"
+    },
+  }
+```
+
+Be sure to define the additional subclasses UUID.
