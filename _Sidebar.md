@@ -1,6 +1,6 @@
 ## General
 - [Home](https://github.com/BG3-Community-Library-Team/BG3-Subclass-Compatibility-Framework/wiki)
-- [Adding Subclass Support](https://github.com/BG3-Community-Library-Team/BG3-Subclass-Compatibility-Framework/wiki/Adding-a-Subclass-to-the-Subclass-Compatibility-Framework)
+- [Adding Subclass Support](https://github.com/BG3-Community-Library-Team/BG3-Subclass-Compatibility-Framework/wiki/Adding-a-Subclass-to-the-Compatibility-Framework)
 - [Supported Mods](https://github.com/BG3-Community-Library-Team/BG3-Subclass-Compatibility-Framework/wiki/Supported-Mods)
 
 ## Compatibility Framework API
