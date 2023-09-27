@@ -1,7 +1,4 @@
-# Compatibility Framework
-The Compatibility Framework provides compatibility between many of the currently released Subclass Mods.
-
-Integrated means that the Framework handles the mod entirely, while API means that the mod uses the API itself.
+_Integrated means that the Framework handles the mod entirely, while API means that the mod uses the API itself._
 
 ## Supported Subclasses
 
