@@ -25,7 +25,7 @@ SelectorTemplate = {
     PrepareType = "AlwaysPrepared", -- Used in SelectSpells, AddSpells. Values: Default, AlwaysPrepared
     CooldownType = "UntilRest",     -- Used in SelectSpells, AddSpells. Values: Default, UntilRest
     BonusType = "AbilityBonus",     -- Used in SelectAbilityBonus
-    LimitToProficiency              -- Used in SelectSkillsExpertise to limit options to those you're proficient in. Optional, defaults to `true`.
+    LimitToProficiency = "false"    -- Used in SelectSkillsExpertise to limit options to those you're proficient in. Optional, defaults to `true`.
     Amounts = {
       2, 1                          -- Used in SelectAbilityBonus, maps to the amounts you get to add to each option
     }
