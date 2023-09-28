@@ -17,14 +17,15 @@ SelectorTemplate = {
   Params = {
     Guid = "",                      -- Used in All
     Amount = "",                    -- Used in All but AddSpells (?)
-    Arg3 = "",                      -- Used in SelectSpells and AddSpells for amount Prepared, also in SelectSkills as a boolean defaulting to true for unknown reasons. and SelectPassives/Equipment in a way that looks kind of like a SelectorId
-    Arg4 = "",                      -- Used in SelectSkillsExpertise, but not actually used anywhere so idk
-    SelectorId = "BardCantrip",     -- SelectSpells
+    Arg3 = "",                      -- Used in SelectSpells and AddSpells for amount Prepared/Swappable
+    Arg4 = "",                      -- Used in SelectSkillsExpertise, but not actually used anywhere, likely SelectorId
+    SelectorId = "BardCantrip",     -- Reference to entry in Defaultvalues to populate default selections
     CastingAbility = "",            -- Used in Select Spells, AddSpells
     ActionResource = "",            -- UUID representation, used in Select Spells, AddSpells
     PrepareType = "AlwaysPrepared", -- Used in SelectSpells, AddSpells. Values: Default, AlwaysPrepared
     CooldownType = "UntilRest",     -- Used in SelectSpells, AddSpells. Values: Default, UntilRest
     BonusType = "AbilityBonus",     -- Used in SelectAbilityBonus
+    LimitToProficiency              -- Used in SelectSkillsExpertise to limit options to those you're proficient in. Optional, defaults to `true`.
     Amounts = {
       2, 1                          -- Used in SelectAbilityBonus, maps to the amounts you get to add to each option
     }
@@ -189,8 +190,8 @@ Selectors = {
     Params = {
       Guid = "SkillList Entry UUID",
       Amount = "Number of selections available, default to 0",
-      SelectorId= "(Optional) I have no clue. It's a Boolean though. Defaults to true.",
-      Arg4 = "(Optional) I have no clue, sorry. Not handled in any of the files, but ScriptExtender picks it up, so worth mentioning here."
+      LimitToProficiency = "(Optional) Defaults to true. Limits selectable options to those you have proficiency in.",
+      SelectorId = "(Optional) SelectorId value of DefaultValue/Skills.lsx"
     }
   }
 }
