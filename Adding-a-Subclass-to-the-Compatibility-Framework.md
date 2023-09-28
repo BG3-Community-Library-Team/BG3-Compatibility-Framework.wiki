@@ -18,7 +18,11 @@ For those that wish not to use the Script Extender in their mod, we'll be keepin
 
 ## Utilizing CF API
 
-To use the CF's API, be sure you have your mod [set up for the Script Extender](https://github.com/Norbyte/bg3se/blob/1e5009ea8bb619341bf394543bcfdb3c9ffe3a9f/API.md#getting-started), and then simply paste this into your `BootstrapServer.lua` and `BoostrapClient.lua` files:
+To use the CF's API, be sure you have your mod [set up for the Script Extender](https://github.com/Norbyte/bg3se/blob/1e5009ea8bb619341bf394543bcfdb3c9ffe3a9f/API.md#getting-started). Adjacent to your `BootstrapClient.lua` and `BootstrapServer.lua` files, create a file titled `InitCompatabilityFramework.lua`. In your `BoostrapClient.lua` and `BootstrapServer.lua` files, paste the following: 
+
+`Ext.Require("InitCompatibilityFramework.lua")`.
+
+Now paste this into your `InitCompatibilityFramework.lua` file:
 
 ```lua
 modGuid = "your-mods-uuid-in-metalsx"
