@@ -2,7 +2,20 @@
 
 The Compatibility Framework contains an API Endpoint to insert Selectors, allowing further compatibility among mods that deal with Progressions.
 
-## API Usage
+## API Usage: Removing Selectors
+***`Api.RemoveSelectors`***
+
+
+```lua
+local payload = {
+  TargetUUID = "feat or progression UUID",
+  FileType = "Either Feat or Progression",
+  Function = "Type of Selector",
+  ListUUID = "List UUID referenced in selector's first parameter"
+}
+```
+
+## API Usage: Adding Selectors
 ***`Api.InsertSelectors`***
 
 This will require a specific object, which will contain information on your ***Mod's UUID***, the ***Target Progression's UUID***, The type of ***Function*** you want to use, whether you want to ***Overwrite*** the existing selector (not currently functional), and the ***Parameters*** needed for your Selector.
