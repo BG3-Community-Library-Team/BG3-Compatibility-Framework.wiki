@@ -1,10 +1,13 @@
 ## Action Resource Group Compatibility
 
-The Compatibility Framework contains an API Endpoint to insert Action Resources into Action Resource Groups, allowing more convenience for mods that want to add Action Resources that function similarly to Spell Slots.
+The Compatibility Framework contains an API Endpoint to insert Action Resources into Action Resource Groups, allowing more convenience for mods that want to add Action Resources that function similarly to Spell Slots, or add new Groups.
 
 ## API Usage: Adding/Removing Selectors
 ***`Api.AddSelectors`***
+
 ***`Api.RemoveSelectors`***
+
+Both of these API calls take the same basic object - a Target UUID and a list of UUIDs that correlate to Action Resource Definitions.
 
 ```lua
 local payload = {
