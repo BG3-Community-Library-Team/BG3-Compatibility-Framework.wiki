@@ -17,7 +17,7 @@ _Integrated means that the Framework handles the mod entirely, while API means t
 ### Cleric
 | Mod                          | Author         | Version | Integrated? | API? | Notes |
 |------------------------------|----------------|---------|-------------|------|-------|
-| [Cleric Subclasses](https://www.nexusmods.com/baldursgate3/mods/432)| [baltavi](https://www.nexusmods.com/baldursgate3/users/6366410)         | 1.0.0 |  <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> | Requires Clerics 2.0.29+|
+| [Cleric Subclasses](https://www.nexusmods.com/baldursgate3/mods/432)| [baltavi](https://www.nexusmods.com/baldursgate3/users/6366410)         | 1.0.0 |  <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> | If using, use Clerics 2.0.29+|
 | [Death Domain Subclass for Cleric](https://www.nexusmods.com/baldursgate3/mods/1552) | [CrackerJackGCO](https://www.nexusmods.com/baldursgate3/users/85819) | 1.0.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> | |
 
 ### Druid
