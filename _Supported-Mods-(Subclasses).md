@@ -33,12 +33,14 @@ _Integrated means that the Framework handles the mod entirely, while API means t
 | [Arcane Archer - Subclass](https://www.nexusmods.com/baldursgate3/mods/1747/) | [ShivasShadow](https://www.nexusmods.com/baldursgate3/users/94470308) | 1.0.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
 | [Diamon's Mystic Manual Subclasses](https://www.nexusmods.com/baldursgate3/mods/1599)| [Backburner26](https://www.nexusmods.com/baldursgate3/users/19603604)| 1.0.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
 | [Marksman](https://www.nexusmods.com/baldursgate3/mods/1278)| [afftor](https://www.nexusmods.com/baldursgate3/users/968899)         | 1.0.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
+| [Psi Warrior](https://www.nexusmods.com/baldursgate3/mods/2859/)| [RedleaderR2](https://www.nexusmods.com/baldursgate3/users/48240353)        | 1.0.0 | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [X] </li></ul> |  |
 | [Rune Knight - Subclass](https://www.nexusmods.com/baldursgate3/mods/2029/) | [ShivasShadow](https://www.nexusmods.com/baldursgate3/users/94470308) | 1.1.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
 | [Samurai Fighter Subclass](https://www.nexusmods.com/baldursgate3/mods/2245) | [Bonnaventura](https://www.nexusmods.com/baldursgate3/users/16769929) | 2.0.1 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
 
 ### Monk
 | Mod                          | Author         | Version | Integrated? | API? | Notes |
 |------------------------------|----------------|---------|-------------|------|-------|
+| [Way of the Ascendant Dragon](https://www.nexusmods.com/baldursgate3/mods/2858) | [OhhLoz](https://www.nexusmods.com/baldursgate3/users/19548289) | 1.0.0 | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [x] </li></ul> |  |
 | [Way of the Drunken Master](https://www.nexusmods.com/baldursgate3/mods/1832) | [JohnnyTheSneeder](https://www.nexusmods.com/baldursgate3/users/188742234) | 1.0.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
 | [Way of Kensei](https://www.nexusmods.com/baldursgate3/mods/1330)| [YuukaYunna](https://www.nexusmods.com/baldursgate3/users/45490107)     | 1.0.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
 | [Zefodias' Kensei](https://www.nexusmods.com/baldursgate3/mods/2252)| [zefodias](https://www.nexusmods.com/baldursgate3/users/2683744)     | 2.1.0+ (API) | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [x] </li></ul> | Supported in v. 1.3+ |
@@ -55,6 +57,7 @@ _Integrated means that the Framework handles the mod entirely, while API means t
 | Mod                          | Author         | Version | Integrated? | API? | Notes |
 |------------------------------|----------------|---------|-------------|------|-------|
 | [Arcane Archer - Subclass](https://www.nexusmods.com/baldursgate3/mods/1747/) | [ShivasShadow](https://www.nexusmods.com/baldursgate3/users/94470308) | 1.0.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
+| [Drakewarden ](https://www.nexusmods.com/baldursgate3/mods/2838) | [Kiderion](https://www.nexusmods.com/baldursgate3/users/5616499) | 1.1.0 | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [X] </li></ul> |  |
 | [Toxicologist - Ranger Subclass](https://www.nexusmods.com/baldursgate3/mods/2306) | [Nitreaux](https://www.nexusmods.com/baldursgate3/users/93135443) | 1.1.0 | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [X] </li></ul> |  |
 
 ### Rogue
