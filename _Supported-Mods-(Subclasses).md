@@ -80,7 +80,8 @@ _Integrated means that the Framework handles the mod entirely, while API means t
 | Mod                          | Author         | Version | Integrated? | API? | Notes |
 |------------------------------|----------------|---------|-------------|------|-------|
 | [Celestial](https://www.nexusmods.com/baldursgate3/mods/1567)| [FluffyDragon24](https://www.nexusmods.com/baldursgate3/users/130905368) | 1.0.0 | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [X] </li></ul> | API support introduced in Celestial Warlock 1.3.0+ |
-| [Fathomless](https://www.nexusmods.com/baldursgate3/mods/2724)| [Veenab](https://www.nexusmods.com/baldursgate3/users/91923668)     | 2.1.0+ | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [X] </li></ul> |  |
+| [Fathomless](https://www.nexusmods.com/baldursgate3/mods/2724)| [Nitreaux](https://www.nexusmods.com/baldursgate3/users/93135443)     | 2.1.0+ | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [X] </li></ul> |  |
+| [The Formless Mother](https://www.nexusmods.com/baldursgate3/mods/2856)| [Veenab](https://www.nexusmods.com/baldursgate3/users/91923668)     | 2.1.0+ | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [X] </li></ul> |  |
 | [Hexblade](https://www.nexusmods.com/baldursgate3/mods/1100)| [Feriat111](https://www.nexusmods.com/baldursgate3/users/26820389)      | 1.0.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
 | [Necromancer - Dread Overlord](https://www.nexusmods.com/baldursgate3/mods/394) | [dreadoverlord](https://www.nexusmods.com/baldursgate3/users/88747523)  | 1.0.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
 | [The Raven Queen](https://www.nexusmods.com/baldursgate3/mods/1895)| [GladoffelLp](https://www.nexusmods.com/baldursgate3/users/53077816) | 1.1.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
