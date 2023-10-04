@@ -25,6 +25,7 @@ _Integrated means that the Framework handles the mod entirely, while API means t
 |------------------------------|----------------|---------|-------------|------|-------|
 | [Circle of Dreams](https://www.nexusmods.com/baldursgate3/mods/1844) | [Kingdomyoshi](https://www.nexusmods.com/baldursgate3/users/27186944) |1.0.0 |  <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
 | [Circle of Stars](https://www.nexusmods.com/baldursgate3/mods/505) | [havsglimt](https://www.nexusmods.com/baldursgate3/users/77184368) |2.0.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> | | |
+| [Circle of Wildfire](https://www.nexusmods.com/baldursgate3/mods/2855) | [havsglimt](https://www.nexusmods.com/baldursgate3/users/77184368)| 2.1.0+ |  <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [x] </li></ul> |  |
 | [Circle of Wildfire](https://www.nexusmods.com/baldursgate3/mods/2044) | [Kingdomyoshi](https://www.nexusmods.com/baldursgate3/users/27186944)| 1.1.0 |  <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
 
 ### Fighter
