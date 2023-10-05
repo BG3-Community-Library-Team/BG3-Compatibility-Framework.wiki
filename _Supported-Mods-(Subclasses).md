@@ -59,6 +59,7 @@ _Integrated means that the Framework handles the mod entirely, while API means t
 |------------------------------|----------------|---------|-------------|------|-------|
 | [Arcane Archer - Subclass](https://www.nexusmods.com/baldursgate3/mods/1747/) | [ShivasShadow](https://www.nexusmods.com/baldursgate3/users/94470308) | 1.0.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
 | [Drakewarden](https://www.nexusmods.com/baldursgate3/mods/2838) | [Kiderion](https://www.nexusmods.com/baldursgate3/users/5616499) | 1.1.0 | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [X] </li></ul> |  |
+| [Swarmkeeper](https://www.nexusmods.com/baldursgate3/mods/494) | [havsglimt](https://www.nexusmods.com/baldursgate3/users/77184368) | 2.1.0+ | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [X] </li></ul> |  Swarmkeepeer 2.1+ |
 | [Toxicologist - Ranger Subclass](https://www.nexusmods.com/baldursgate3/mods/2306) | [Nitreaux](https://www.nexusmods.com/baldursgate3/users/93135443) | 1.1.0 | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [X] </li></ul> |  |
 
 ### Rogue
