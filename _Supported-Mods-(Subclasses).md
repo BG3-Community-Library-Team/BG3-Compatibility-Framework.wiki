@@ -7,6 +7,7 @@ _Integrated means that the Framework handles the mod entirely, while API means t
 |------------------------------|----------------|---------|-------------|------|-------|
 | [Path of the Giant](https://www.nexusmods.com/baldursgate3/mods/1806)| [Sewinlife](https://www.nexusmods.com/baldursgate3/users/5152522)          | 2.1.0+ (API) | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [X] </li></ul> | Supported in 0.0.0.16+ |
 | [Path of the Crusher](https://www.nexusmods.com/baldursgate3/mods/1858)| [Colten88](https://www.nexusmods.com/baldursgate3/users/26603939)        | 2.1.0+ (API) | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [X] </li></ul> | Supported in 0.2+ |
+| [Path of the Storm Herald](https://www.nexusmods.com/baldursgate3/mods/2996/)| [Nitreaux](https://www.nexusmods.com/baldursgate3/users/93135443)        | 2.1.0+ (API) | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [X] </li></ul> | |
 
 ### Bard
 | Mod                        | Author         | Version | Integrated? | API? | Notes |
