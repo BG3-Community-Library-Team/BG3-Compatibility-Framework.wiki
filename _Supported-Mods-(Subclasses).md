@@ -88,7 +88,8 @@ _Integrated means that the Framework handles the mod entirely, while API means t
 | [Hexblade](https://www.nexusmods.com/baldursgate3/mods/1100)| [Feriat111](https://www.nexusmods.com/baldursgate3/users/26820389)      | 1.0.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
 | [Necromancer - Dread Overlord](https://www.nexusmods.com/baldursgate3/mods/394) | [dreadoverlord](https://www.nexusmods.com/baldursgate3/users/88747523)  | 1.0.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
 | [The Raven Queen](https://www.nexusmods.com/baldursgate3/mods/1895)| [GladoffelLp](https://www.nexusmods.com/baldursgate3/users/53077816) | 1.1.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
-| [Undead](https://www.nexusmods.com/baldursgate3/mods/2612)| [Veenab](https://www.nexusmods.com/baldursgate3/users/91923668)     | 2.1.0+ | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [X] </li></ul> |  |
+| [Undead](https://www.nexusmods.com/baldursgate3/mods/3045)| [CyberSpektre](https://www.nexusmods.com/baldursgate3/users/114328823)     | 2.1.0+ | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [X] </li></ul> | Undead Warlock v1.1.6+ |
+| [Undead](https://www.nexusmods.com/baldursgate3/mods/2612)| [Veenab](https://www.nexusmods.com/baldursgate3/users/91923668)     | 2.1.0+ | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [X] </li></ul> | |
 
 ### Wizard
 | Mod                          | Author         | Version | Integrated? | API? | Notes |
