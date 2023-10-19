@@ -12,13 +12,15 @@ Behind the scenes, these all work in the same way, so the same API call can be u
 Your object will look like this:
 ```lua
 MyBString = {
-  modGuid = "Your Mod's UUID as defined in meta.lsx",
-  Target = "The Progression or Feat ID you're aiming for",
-  FileType = "either Progression or Feat, defaults to Progression if not included",
-  Type = "either Boosts, PassivesAdded, PassivesRemoved, or Requirements",
-  Strings = {
-    "Boost(1, 2, blah)",
-    "OtherBoost(1),
+  payload = {
+    modGuid = "Your Mod's UUID as defined in meta.lsx",
+    Target = "The Progression or Feat ID you're aiming for",
+    FileType = "either Progression or Feat, defaults to Progression if not included",
+    Type = "either Boosts, PassivesAdded, PassivesRemoved, or Requirements",
+    Strings = {
+      "Boost(1, 2, blah)",
+      "OtherBoost(1),
+    }
   }
 }
 ```
@@ -32,12 +34,14 @@ Behind the scenes, these all work in the same way, so the same API call can be u
 
 ```lua
 MyStringsToRemove = {
-  Target = "Feat or Progression UUID",
-  FileType = "Either Progression or Feat, defaulting to Progression.",
-  Type = "either Boosts, PassivesAdded, PassivesRemoved, or Requirements",
-  Strings = {
-    "Boost(1, 2, blah)",
-    "OtherBoost(1),
+  Payload = {
+    Target = "Feat or Progression UUID",
+    FileType = "Either Progression or Feat, defaulting to Progression.",
+    Type = "either Boosts, PassivesAdded, PassivesRemoved, or Requirements",
+    Strings = {
+      "Boost(1, 2, blah)",
+      "OtherBoost(1),
+    }
   }
 }
 ```
