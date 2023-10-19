@@ -10,6 +10,7 @@
    - [Subclasses](https://github.com/BG3-Community-Library-Team/BG3-Subclass-Compatibility-Framework/wiki/_Class-Module)
    - [Selectors](https://github.com/BG3-Community-Library-Team/BG3-Subclass-Compatibility-Framework/wiki/_Selector-API)
    - [Boosts/Passives/Requirements](https://github.com/BG3-Community-Library-Team/BG3-Subclass-Compatibility-Framework/wiki/_Boosts-and-Passives)
+- [Races Module](https://github.com/BG3-Community-Library-Team/BG3-Compatibility-Framework/wiki/_Races-API)
 - [Lists Module](https://github.com/BG3-Community-Library-Team/BG3-Subclass-Compatibility-Framework/wiki/_Lists-API)
 - [Action Resource Groups](https://github.com/BG3-Community-Library-Team/BG3-Compatibility-Framework/wiki/_ActionResourceGroup%E2%80%90API)
 - [Debugging](https://github.com/BG3-Community-Library-Team/BG3-Subclass-Compatibility-Framework/wiki/_Debugging)
