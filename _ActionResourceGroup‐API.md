@@ -11,6 +11,7 @@ Both of these API calls take the same basic object - a Target UUID and a list of
 
 ```lua
 local payload = {
+    modGuid = "",
     TargetUUID = "",
     Definitions = {
       "", "", "", ...
