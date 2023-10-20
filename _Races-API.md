@@ -9,7 +9,7 @@ The Compatibility Framework allows you to dynamically insert and remove children
   local raceChildData = {
     Author_ModDescriptor = {
       modGuid = "UUID defined in meta.lsx",
-      subClassGuid = "UUID for Race to be affected",
+      raceGuid= "UUID for Race to be affected",
       children = {
         entry = {
           Type = "Node ID - so ExcludeGods, EyeColors, Tags, etc.",
