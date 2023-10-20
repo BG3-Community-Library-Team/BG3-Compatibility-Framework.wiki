@@ -14,6 +14,10 @@ The Compatibility Framework allows you to dynamically insert and remove children
         entry = {
           Type = "Node ID - so ExcludeGods, EyeColors, Tags, etc.",
           Value = "UUID"
+        },
+        entryB = {
+          Type = "Node ID - so ExcludeGods, EyeColors, Tags, etc.",
+          Value = "UUID"
         }
       }
     }
