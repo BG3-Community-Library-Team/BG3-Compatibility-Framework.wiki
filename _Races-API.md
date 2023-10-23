@@ -1,5 +1,5 @@
 ## Races Configuration
-The Compatibility Framework allows you to dynamically insert and remove children fields from `Races.lsx` entries using a configuration file, `Mods/ModName/ScriptExtender/CompatibilityFrameworkConfig.lua`:
+The Compatibility Framework allows you to dynamically insert and remove children fields from `Races.lsx` entries using a configuration file, `Mods/ModName/ScriptExtender/CompatibilityFrameworkConfig.json`:
 
 ```json
 {
