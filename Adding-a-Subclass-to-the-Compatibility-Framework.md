@@ -16,7 +16,33 @@ Using the API is by far the easiest approach, and has many benefits:
 
 For those that wish not to use the Script Extender in their mod, we'll be keeping Integrated support available, as outlined under [Integrating Support into CF](#integrating-support-into-cf). As mods switch over to using CF API, we'll phase out their entries in our codebase's integrated support.
 
-## Utilizing CF API
+## Utilizing JSON Configuration Files
+To use the CF's Configuration file method, you'll need to do the following:
+
+1. In your mod's Workspace, under `Mod/ModName/`, create a `ScriptExtender` folder if it doesn't already exist.
+2. In the newly-created `ScriptExtender` folder, create a new file, `CompatibilityFrameworkConfig.json`.
+
+Now copy the following into `CompatibilityFrameworkConfig.json`:
+
+```json
+{
+  "FileVersion": 1,
+  "Progressions": [
+    {
+      "UUID": "your-subclasses-class-description-uuid",
+      "Subclasses": [
+        {
+          "UUID": "your-subclasses-class-description-uuid",
+          "SubClassName": "English-localized name for your class (Optional)",
+          "Class": "lowercase parent class name or uuid of the progression where you get the subclass choice"
+        }
+      ],
+    }
+  ],
+}
+```
+
+## Utilizing CF API Directly
 
 To use the CF's API, be sure you have your mod [set up for the Script Extender](https://github.com/Norbyte/bg3se/blob/1e5009ea8bb619341bf394543bcfdb3c9ffe3a9f/API.md#getting-started). Adjacent to your `BootstrapClient.lua` and `BootstrapServer.lua` files, create a file titled `InitCompatabilityFramework.lua`. In your `BoostrapClient.lua` and `BootstrapServer.lua` files, paste the following: 
 
@@ -26,7 +52,7 @@ Now paste this into your `InitCompatibilityFramework.lua` file:
 
 ```lua
 modGuid = "your-mods-uuid-in-metalsx"
-subClassGuid = "your-subclasses-class-description-uuid
+subClassGuid = "your-subclasses-class-description-uuid"
 
 if Ext.Mod.IsModLoaded("67fbbd53-7c7d-4cfa-9409-6d737b4d92a9") then
   local subClasses = {
