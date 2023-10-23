@@ -27,7 +27,7 @@ The Compatibility Framework allows you to dynamically insert and remove children
 The `Type` field corresponds to the `node id=""` value of a given element. You can add and remove multiple entries by providing additional objects wrapped in curly braces.
 
 ## Races API
-The Compatibility Framework also allows you to dynamically insert and remove children fields from `Races.lsx` entries using the following Endpoints:
+The Compatibility Framework also allows you to dynamically insert and remove children fields from `Races.lsx` entries in LUA using the following Endpoints:
 
 ### Api.InsertRaceChildData and Api.RemoveRaceChildData
 
