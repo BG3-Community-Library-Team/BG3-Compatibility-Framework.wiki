@@ -4,17 +4,8 @@
 
 The Compatibility Framework(CF) makes it easy to make your Subclass compatible with other Subclass mods. There are two options:
 
-1. Utilizing the Compatibility Framework's Exposed API
-2. Integrating Support into the Compatibility Framework
-
-Using the API is by far the easiest approach, and has many benefits:
-- No need to make Pull Requests to the CF
-- No need to wait for an update to the CF Update for compatibility to work
-- Many mods and mod requirements are already using the Script Extender, so you don't need to worry about "Yet another requirement"
-- SCF support for your mod is entirely under your control - if you make any changes to your Subclass or Mod's UUID, you only need to update them within your mod. 
-- The use of CF is optional - your users don't need to install the SCF, as the Support function won't be triggered unless the Subclass Compatibility Framework is installed
-
-For those that wish not to use the Script Extender in their mod, we'll be keeping Integrated support available, as outlined under [Integrating Support into CF](#integrating-support-into-cf). As mods switch over to using CF API, we'll phase out their entries in our codebase's integrated support.
+1. Utilizing the Compatibility Framework's Configuration-Loading method
+2. Utilizing the Compatibility Framework's Exposed API
 
 ## Utilizing JSON Configuration Files
 To use the CF's Configuration file method, you'll need to do the following:
