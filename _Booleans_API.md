@@ -1,0 +1,66 @@
+## Config
+
+```json
+{
+  "FileVersion": 1,
+  "Progressions": [
+    {
+      "UUID": "class-progression-uuid",
+      "Booleans": [
+        {
+          "Action": "Insert or Remove",
+          "Key": "AllowImprovement, IsMulticlass, or CanBeTakenMultipleTimes"
+          "Value": true/false
+        }
+      ]
+   }
+}
+```
+
+## API
+
+The Compatibility Framework contains an API Endpoint to insert Boosts and PassivesAdded/Removed, allowing further compatibility among mods that deal with Progressions and Feats.
+
+## Adding Strings
+Behind the scenes, these all work in the same way, so the same API call can be used for all of them, but for ease of use, I've added multiple endpoints that will call the same logic:
+
+- `Api.InsertBoosts`
+- `Api.InsertPassives`
+- `Api.InsertPassivesForRemoval`
+
+Your object will look like this:
+```lua
+MyBString = {
+  payload = {
+    modGuid = "Your Mod's UUID as defined in meta.lsx",
+    Target = "The Progression or Feat ID you're aiming for",
+    FileType = "either Progression or Feat, defaults to Progression if not included",
+    Type = "either Boosts, PassivesAdded, PassivesRemoved, or Requirements",
+    Strings = {
+      "Boost(1, 2, blah)",
+      "OtherBoost(1),
+    }
+  }
+}
+```
+
+## Removing Strings
+Behind the scenes, these all work in the same way, so the same API call can be used for all of them, but for ease of use, I've added multiple endpoints that will call the same logic:
+
+- `Api.RemoveBoosts`
+- `Api.RemovePassives`
+- `Api.RemovePassivesForRemoval`
+
+```lua
+MyStringsToRemove = {
+  Payload = {
+    Target = "Feat or Progression UUID",
+    FileType = "Either Progression or Feat, defaulting to Progression.",
+    Type = "either Boosts, PassivesAdded, PassivesRemoved, or Requirements",
+    Strings = {
+      "Boost(1, 2, blah)",
+      "OtherBoost(1),
+    }
+  }
+}
+```
