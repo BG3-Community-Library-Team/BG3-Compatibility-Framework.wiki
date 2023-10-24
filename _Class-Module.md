@@ -1,3 +1,24 @@
+### Config
+
+```json
+{
+  "FileVersion": 1,
+  "Progressions": [
+    {
+      "UUID": "class-progression-uuid",
+      "Subclasses": [
+        {
+          "UUID": "your-subclasses-class-description-uuid",
+          "SubClassName": "English-localized name for your class (Optional)",
+          "Class": "lowercase parent class name or uuid of the progression where you get the subclass choice"
+        }
+      ],
+    }
+  ],
+}
+```
+
+## API
 ### Api.InsertSubClasses
 
 `InsertSubClasses` provides Compatibility Framework support for individual subclasses. It takes in a table of objects, each containing 3-4 values: `modGuid`, `subClassGuid`, `class`, and `subClassName`. You will also want to change the `AuthorSubclass` variable name.
