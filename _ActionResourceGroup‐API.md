@@ -1,8 +1,22 @@
-## Action Resource Group Compatibility
+## Config
 
+```json
+{
+  "FileVersion": 1,
+  "ActionResourceGroups": [
+    {
+      "UUID": "UUID of Action Resource Group Definition Entry",
+      "Definitions": ["UUID of Action Resource", "UUID of Action Resource", "UUID of Action Resource"],
+      "Action": "Insert or Remove"
+    }
+  ]
+}
+```
+
+## API
 The Compatibility Framework contains an API Endpoint to insert Action Resources into Action Resource Groups, allowing more convenience for mods that want to add Action Resources that function similarly to Spell Slots, or add new Groups.
 
-## API Usage: Adding/Removing Selectors
+### Adding/Removing Selectors
 ***`Api.AddSelectors`***
 
 ***`Api.RemoveSelectors`***
