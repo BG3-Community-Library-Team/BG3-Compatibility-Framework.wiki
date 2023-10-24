@@ -1,8 +1,29 @@
-## Selector Compatibility
+## Config
+### Config
+
+```json
+{
+  "FileVersion": 1,
+  "Progressions": [
+    {
+      "UUID": "class-progression-uuid",
+      "Selectors": [
+        {
+          "Action": "Insert",
+          "Function": "SelectSpells",
+          "Params": {
+             (See Params section in API Info below)
+          }
+        }
+      ],
+   }
+}
+```
+## API
 
 The Compatibility Framework contains an API Endpoint to insert Selectors, allowing further compatibility among mods that deal with Feats and Progressions.
 
-## API Usage: Removing Selectors
+### Removing Selectors
 ***`Api.RemoveSelectors`***
 
 
@@ -15,7 +36,7 @@ local payload = {
 }
 ```
 
-## API Usage: Adding Selectors
+### Adding Selectors
 ***`Api.InsertSelectors`***
 
 This will require a specific object, which will contain information on your ***Mod's UUID***, the ***Target Progression's UUID***, The type of ***Function*** you want to use, whether you want to ***Overwrite*** the existing selector (not currently functional), and the ***Parameters*** needed for your Selector.
