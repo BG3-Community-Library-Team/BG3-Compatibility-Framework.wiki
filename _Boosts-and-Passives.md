@@ -13,7 +13,8 @@
           "Strings": ["Name of Passive or Boost/Requirement Function Call", "Another Name of Passive or Boost/Requirement Function Call"]
         }
       ]
-   }
+    }
+  ]
 }
 ```
 
