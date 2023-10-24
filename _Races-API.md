@@ -15,7 +15,7 @@ The Compatibility Framework allows you to dynamically insert and remove children
         },
         {
           "Type": "LipsMakeupColors",
-          "Values": ["bdf9b779-002c-4077-b377-8ea7c1faa795",
+          "Values": ["bdf9b779-002c-4077-b377-8ea7c1faa795"],
           "Action": "Remove"
         }
       ]
