@@ -20,7 +20,7 @@
 
 The Compatibility Framework contains an API Endpoint to set Boolean values in Progressions or Feats
 
-## Setting Booleans
+### Setting Booleans
 Behind the scenes, these all work in the same way, so the same API call can be used for all of them, but for ease of use, I've added multiple endpoints that will call the same logic:
 
 - `Api.SetBoolean`
