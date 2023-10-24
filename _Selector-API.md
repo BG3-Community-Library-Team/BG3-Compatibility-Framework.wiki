@@ -12,7 +12,7 @@
           "Action": "Insert",
           "Function": "SelectSpells",
           "Params": {
-             // (See Params section in API Info below)
+             (See Params section in API Info below)
           }
         }
       ],
