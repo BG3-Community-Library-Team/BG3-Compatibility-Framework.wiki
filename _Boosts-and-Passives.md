@@ -1,8 +1,27 @@
-## Boosts, PassivesAdded, and PassivedRemoved Compatibility
+## Config
+
+```json
+{
+  "FileVersion": 1,
+  "Progressions": [
+    {
+      "UUID": "class-progression-uuid",
+      "Strings": [
+        {
+          "Action": "Insert or Remove",
+          "Type": "Boosts, PassivesAdded, PassivesRemoved, or Requirements",
+          "Strings": ["Name of Passive or Boost/Requirement Function Call", "Another Name of Passive or Boost/Requirement Function Call"]
+        }
+      ]
+   }
+}
+```
+
+## API
 
 The Compatibility Framework contains an API Endpoint to insert Boosts and PassivesAdded/Removed, allowing further compatibility among mods that deal with Progressions and Feats.
 
-## API Usage: Adding Strings
+## Adding Strings
 Behind the scenes, these all work in the same way, so the same API call can be used for all of them, but for ease of use, I've added multiple endpoints that will call the same logic:
 
 - `Api.InsertBoosts`
@@ -25,7 +44,7 @@ MyBString = {
 }
 ```
 
-## API Usage: Removing Strings
+## Removing Strings
 Behind the scenes, these all work in the same way, so the same API call can be used for all of them, but for ease of use, I've added multiple endpoints that will call the same logic:
 
 - `Api.RemoveBoosts`
