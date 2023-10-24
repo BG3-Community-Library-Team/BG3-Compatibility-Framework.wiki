@@ -14,7 +14,7 @@
 }
 ```
 
-### API Usage
+## API Usage
 The Compatibility Framework contains an API Endpoint to insert into SpellLists, PassiveLists, and SkillLists, allowing better compatibility among mods that deal with Lists.
 
 ***`Api.InsertToList`***
