@@ -7,7 +7,7 @@
     {
       "Action": "Insert",
       "UUID": "UUID of List",
-      "Type": "Spells, Skills, or Passives",
+      "Type": "SpellList, SkillList, or PassiveList",
       "Items": ["Name of Spell/Passive/etc", "additional spell/passive/etc name"]
     }
   ]
