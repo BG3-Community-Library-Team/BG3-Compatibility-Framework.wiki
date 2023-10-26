@@ -9,7 +9,7 @@
       "Subclasses": [
         {
           "UUID": "your-subclasses-class-description-uuid",
-          "modGuid": "UUID Of Mod required for Insertion (Optional)"
+          "modGuid": "UUID Of Mod required for Insertion (Optional - defaults to the one that provides the config)"
         }
       ],
     }
