@@ -95,7 +95,7 @@ _Integrated means that the Framework handles the mod entirely, while API means t
 | Mod                          | Author         | Version | Integrated? | API? | Notes |
 |------------------------------|----------------|---------|-------------|------|-------|
 | [Bladesinger](https://www.nexusmods.com/baldursgate3/mods/279)| [DiZ91891](https://www.nexusmods.com/baldursgate3/users/57776731)        | 1.0.0 | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [X] </li></ul> |  |
-| [Graviturgy Magic](https://www.nexusmods.com/baldursgate3/mods/484)| [havsglimt](https://www.nexusmods.com/baldursgate3/users/77184368)        | 2.1.1 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
+| [Graviturgy Magic](https://www.nexusmods.com/baldursgate3/mods/484)| [havsglimt](https://www.nexusmods.com/baldursgate3/users/77184368)        | 2.1.1 | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [X] </li></ul> |  |
 | [Runesmith](https://www.nexusmods.com/baldursgate3/mods/2563)| [fierrof](https://www.nexusmods.com/baldursgate3/users/466538)        | 2.1.0+ | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [x] </li></ul> |  |
 | [Sorcery](https://www.nexusmods.com/baldursgate3/mods/446)| [fmsette](https://www.nexusmods.com/baldursgate3/users/129362963)        | 1.0.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
 | [War Magic](https://www.nexusmods.com/baldursgate3/mods/924)| [fierrof](https://www.nexusmods.com/baldursgate3/users/466538)        | 1.0.0 | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [x] </li></ul> |  |
