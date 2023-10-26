@@ -39,7 +39,7 @@ MyBString = {
     Type = "either Boosts, PassivesAdded, PassivesRemoved, or Requirements",
     Strings = {
       "Boost(1, 2, blah)",
-      "OtherBoost(1),
+      "OtherBoost(1)",
     }
   }
 }
