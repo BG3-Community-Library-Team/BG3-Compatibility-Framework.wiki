@@ -13,5 +13,6 @@
    - [Booleans (True/False)](https://github.com/BG3-Community-Library-Team/BG3-Compatibility-Framework/wiki/_Booleans_API)
 - [Races Module](https://github.com/BG3-Community-Library-Team/BG3-Compatibility-Framework/wiki/_Races-API)
 - [Lists Module](https://github.com/BG3-Community-Library-Team/BG3-Subclass-Compatibility-Framework/wiki/_Lists-API)
-- [Action Resource Groups](https://github.com/BG3-Community-Library-Team/BG3-Compatibility-Framework/wiki/_ActionResourceGroup%E2%80%90API)
+- [Action Resource Groups Module](https://github.com/BG3-Community-Library-Team/BG3-Compatibility-Framework/wiki/_ActionResourceGroup%E2%80%90API)
+- [Spells Module](https://github.com/BG3-Community-Library-Team/BG3-Compatibility-Framework/wiki/_Spell-API)
 - [Debugging](https://github.com/BG3-Community-Library-Team/BG3-Subclass-Compatibility-Framework/wiki/_Debugging)
