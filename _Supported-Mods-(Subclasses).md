@@ -76,7 +76,7 @@ _Integrated means that the Framework handles the mod entirely, while API means t
 | Mod                          | Author         | Version | Integrated? | API? | Notes |
 |------------------------------|----------------|---------|-------------|------|-------|
 | [Animist Sorcerer](https://www.nexusmods.com/baldursgate3/mods/2128)| [RedleaderR2](https://www.nexusmods.com/baldursgate3/users/48240353)  | 2.1.0 | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [x] </li></ul> |  |
-| [Shadow Sorcery](https://www.nexusmods.com/baldursgate3/mods/923)| [Baaleos](https://www.nexusmods.com/baldursgate3/users/1111397)   | 1.0.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
+| [Shadow Sorcery](https://www.nexusmods.com/baldursgate3/mods/923)| [Baaleos](https://www.nexusmods.com/baldursgate3/users/1111397)   | 1.0.0 | <ul align="center"><li>- [ ] </li></ul> |<ul align="center"><li>- [X] </li></ul> |  |
 | [Stone Sorcery](https://www.nexusmods.com/baldursgate3/mods/2274)| [CodyAbode](https://www.nexusmods.com/baldursgate3/users/5334115)  | 2.1.0 | <ul align="center"><li>- [x] </li></ul> |<ul align="center"><li>- [ ] </li></ul> |  |
 
 ### Warlock
