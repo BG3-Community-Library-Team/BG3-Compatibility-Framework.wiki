@@ -7,12 +7,14 @@
     {
       "Action": "Insert",
       "UUID": "UUID of List",
+      "UUIDs": ["UUID of List", "Another UUID of a List"]
       "Type": "SpellList, SkillList, or PassiveList",
       "Items": ["Name of Spell/Passive/etc", "additional spell/passive/etc name"]
     }
   ]
 }
 ```
+_Note: Only include UUID ***OR*** UUIDs_
 
 ## API Usage
 The Compatibility Framework contains an API Endpoint to insert into SpellLists, PassiveLists, and SkillLists, allowing better compatibility among mods that deal with Lists.
