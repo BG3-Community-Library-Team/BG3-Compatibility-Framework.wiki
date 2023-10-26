@@ -8,10 +8,12 @@
       "UUID": "class-progression-uuid",
       "Selectors": [
         {
-          "Action": "Insert",
-          "Function": "SelectSpells",
+          "Action": "Insert or Remove",
+          "Function": "SelectSpells, AddSpells, SelectSkills, SelectAbilities, SelectAbilityBonus, SelectEquipment, SelectSkillsExpertise, SelectPassives",
           "Params": {
-             (See Params section in API Info below)
+            "Guid": "uuid of list",
+            "Amount": "amount to be selectable",
+            // (See API section for other parameters)
           }
         }
       ],
