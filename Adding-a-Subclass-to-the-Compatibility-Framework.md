@@ -24,8 +24,7 @@ Now copy the following into `CompatibilityFrameworkConfig.json`:
       "Subclasses": [
         {
           "UUID": "your-subclasses-class-description-uuid",
-          "SubClassName": "English-localized name for your class (Optional)",
-          "Class": "lowercase parent class name or uuid of the progression where you get the subclass choice"
+          "modGuid": "UUID Of Mod required for Insertion (Optional - defaults to the one that provides the config)"
         }
       ],
     }
