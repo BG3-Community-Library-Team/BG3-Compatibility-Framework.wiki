@@ -8,6 +8,7 @@
       "UUID": "class-progression-uuid",
       "Selectors": [
         {
+          "modGuid": "UUID of Required Mod (Optional)",
           "Action": "Insert or Remove",
           "Function": "SelectSpells, AddSpells, SelectSkills, SelectAbilities, SelectAbilityBonus, SelectEquipment, SelectSkillsExpertise, SelectPassives",
           "Params": {
