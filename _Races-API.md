@@ -10,11 +10,13 @@ The Compatibility Framework allows you to dynamically insert and remove children
       "Children": [
         {
           "Type": "EyeColors",
+          "modGuid": "UUID of required mod (Optional)",
           "Values": ["bdf9b779-002c-4077-b377-8ea7c1faa795", "3e4d5829-7bfd-446a-9e7d-ac8d0948c1e4"]
           "Action": "Insert"
         },
         {
           "Type": "LipsMakeupColors",
+          "modGuid": "UUID of required mod (Optional)",
           "Values": ["bdf9b779-002c-4077-b377-8ea7c1faa795"],
           "Action": "Remove"
         }
