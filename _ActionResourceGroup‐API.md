@@ -7,6 +7,7 @@
     {
       "UUID": "UUID of Action Resource Group Definition Entry",
       "Definitions": ["UUID of Action Resource", "UUID of Action Resource", "UUID of Action Resource"],
+      "modGuid": "UUID of required mod (Optional)",
       "Action": "Insert or Remove"
     }
   ]
