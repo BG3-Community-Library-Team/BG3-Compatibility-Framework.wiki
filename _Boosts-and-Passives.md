@@ -10,7 +10,7 @@
         {
           "Action": "Insert or Remove",
           "Type": "Boosts, PassivesAdded, PassivesRemoved, or Requirements",
-          "modGuid": "UUID of required mod (Optional)"
+          "modGuid": "UUID of required mod (Optional)",
           "Strings": ["Name of Passive or Boost/Requirement Function Call", "Another Name of Passive or Boost/Requirement Function Call"]
         }
       ]
