@@ -8,7 +8,8 @@
       "UUID": "class-progression-uuid",
       "Subclasses": [
         {
-          "UUID": "your-subclasses-class-description-uuid",
+          "UUID": "your-subclasses-class-description-uuid - use this or UUIDs, but not both",
+          "UUIDs": ["first-subclass-class-description-uuid", "second-subclass-class-description-uuid"]
           "modGuid": "UUID Of Mod required for Insertion (Optional - defaults to the one that provides the config)"
         }
       ],
