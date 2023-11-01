@@ -5,7 +5,8 @@
   "FileVersion": 1,
   "Progressions": [
     {
-      "UUID": "class-progression-uuid",
+      "UUID": "class-progression-uuid - use this or UUIDs, but not both",
+      "UUID": ["first-class-progression-uuid", "second-class-progression-uuid"],
       "Strings": [
         {
           "Action": "Insert or Remove",
