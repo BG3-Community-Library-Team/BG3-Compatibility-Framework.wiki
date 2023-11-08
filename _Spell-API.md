@@ -8,7 +8,7 @@ Even though this is marked as the Spells Module, and the below  it encompasses A
   "FileVersion": 1,
   "Spells": [
     {
-      "ID": "Container Spell ID",
+      "ID": "Spell to edit",
       "Action": "Insert",
       "ContainerSpells": [
         "Spell to add",
