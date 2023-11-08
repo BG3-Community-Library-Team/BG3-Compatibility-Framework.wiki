@@ -1,4 +1,8 @@
 ## Config
+The Compatibility Framework allows you to modify Stats Data - that is, Spells, Passives, Statuses, Armor, Weapons, etc. A big use case for this would be dynamic insertion of data into a Container Spell, as in the below example, but any field that Script Extender is capable of understanding can be changed - as long as you're not trying to edit a Functor, basically.
+
+Even though this is marked as the Spells Module, and the below  it encompasses Actions, Passives, Statuses, Armor, Weapons, etc. Any `Stats/Generated/Data/` .txt's data can be modified, and it would all be under the "Spells" section of your JSON config.
+
 ```json
 {
   "FileVersion": 1,
