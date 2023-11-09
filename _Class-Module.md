@@ -6,7 +6,7 @@
   "Progressions": [
     {
       "UUID": "class-progression-uuid - use this or UUIDs, but not both",
-      "UUID": ["first-class-progression-uuid", "second-class-progression-uuid"],
+      "UUIDs": ["first-class-progression-uuid", "second-class-progression-uuid"],
       "Subclasses": [
         {
           "UUID": "your-subclasses-class-description-uuid - use this or UUIDs, but not both",
