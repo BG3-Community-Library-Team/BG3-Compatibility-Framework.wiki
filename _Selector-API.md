@@ -18,7 +18,7 @@
             // (See API section for other parameters)
           }
         }
-      ],
+      ]
     }
   ]
 }
