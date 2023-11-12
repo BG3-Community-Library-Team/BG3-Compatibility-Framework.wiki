@@ -13,9 +13,9 @@
           "UUIDs": ["first-subclass-class-description-uuid", "second-subclass-class-description-uuid"],
           "modGuid": "UUID Of Mod required for Insertion (Optional - defaults to the one that provides the config)"
         }
-      ],
+      ]
     }
-  ],
+  ]
 }
 ```
 
