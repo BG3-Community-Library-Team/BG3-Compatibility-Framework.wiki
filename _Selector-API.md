@@ -1,5 +1,6 @@
 ## Config
 
+### Addition
 ```json
 {
   "FileVersion": 1,
@@ -10,13 +11,34 @@
       "Selectors": [
         {
           "modGuid": "UUID of Required Mod (Optional)",
-          "Action": "Insert or Remove",
+          "Action": "Insert",
           "Function": "SelectSpells, AddSpells, SelectSkills, SelectAbilities, SelectAbilityBonus, SelectEquipment, SelectSkillsExpertise, SelectPassives",
           "Params": {
             "Guid": "uuid of list",
             "Amount": "amount to be selectable",
             // (See API section for other parameters)
           }
+        }
+      ]
+    }
+  ]
+}
+```
+
+### Removal
+```json
+{
+  "FileVersion": 1,
+  "Progressions": [
+    {
+      "UUID": "class-progression-uuid - use this or UUIDs, but not both",
+      "UUIDs": ["first-class-progression-uuid", "second-class-progression-uuid"],
+      "Selectors": [
+        {
+          "modGuid": "UUID of Required Mod (Optional)",
+          "Action": "Remove",
+          "Function": "SelectSpells, AddSpells, SelectSkills, SelectAbilities, SelectAbilityBonus, SelectEquipment, SelectSkillsExpertise, SelectPassives",
+          "ListUUID": "uuid of list referenced in selectors first parameter",
         }
       ]
     }
