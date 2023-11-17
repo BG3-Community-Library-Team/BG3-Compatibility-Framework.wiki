@@ -12,7 +12,7 @@
         {
           "modGuid": "UUID of Required Mod (Optional)",
           "Action": "Insert",
-          "Function": "SelectSpells, AddSpells, SelectSkills, SelectAbilities, SelectAbilityBonus, SelectEquipment, SelectSkillsExpertise, SelectPassives",
+          "Function": "SelectSpells, AddSpells, SelectSkills, SelectAbilities, SelectAbilityBonus, SelectEquipment, SelectSkillsExpertise, SelectPassives, ReplacePassives",
           "Params": {
             "Guid": "uuid of list",
             "Amount": "amount to be selectable",
@@ -37,7 +37,7 @@
         {
           "modGuid": "UUID of Required Mod (Optional)",
           "Action": "Remove",
-          "Function": "SelectSpells, AddSpells, SelectSkills, SelectAbilities, SelectAbilityBonus, SelectEquipment, SelectSkillsExpertise, SelectPassives",
+          "Function": "SelectSpells, AddSpells, SelectSkills, SelectAbilities, SelectAbilityBonus, SelectEquipment, SelectSkillsExpertise, SelectPassives, ReplacePassives",
           "ListUUID": "uuid of list referenced in selectors first parameter",
         }
       ]
