@@ -1,3 +1,5 @@
+_This page is out-of-date, as it's a challenge to index all mods using CF. Important to note, some mods use the API directly, and will need to update for 2.6.1+ of CF, as their call loads too late for the API to work._
+
 _Integrated means that the Framework handles the mod entirely, while API means that the mod uses the API itself._
 
 ## Supported Subclasses
