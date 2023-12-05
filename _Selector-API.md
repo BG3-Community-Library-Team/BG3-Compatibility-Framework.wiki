@@ -74,7 +74,6 @@ SelectorTemplate = {
   Target = "",           -- UUID of Feat/progression
   FileType = "",                    -- Either "Feat" or "Progression", defaulting to "Progression"
   Function = "",                    -- SelectSpells, AddSpells, SelectSkills, SelectAbilities, SelectAbilityBonus, SelectEquipment, SelectSkillsExpertise, SelectPassives"
-  Overwrite = "0 or 1",             -- 0 is additive. 1 Overwrite's what's in the Selector entirely. Generally you'll want 0.
   Params = {
     Guid = "",                      -- Used in All
     Amount = "",                    -- Used in All but AddSpells (?)
@@ -104,7 +103,6 @@ if Ext.Mod.IsModLoaded("67fbbd53-7c7d-4cfa-9409-6d737b4d92a9") then
             Target = "UUID OF FEAT/PROGRESSION",
             FileType = "Feat or Progression",
             FileType = "Progression",
-            Overwrite = "0",
             Params = {
                 UUID = "Equipment Set UUID",
                 Amount = "Number of selections available from set",
@@ -124,8 +122,8 @@ This example is for `SelectEquipment`. Just replace the selector with your own b
 
 Here's a breakdown of what it's doing:
 
-1. Checks if SCF is loaded, and if so, defines Selectors object.
-2. Creates a function `OnSessionLoaded()`, which calls the SCF's `InsertSelector()` API Endpoint and passes through the Selectors object.
+1. Checks if CF is loaded, and if so, defines Selectors object.
+2. Creates a function `OnSessionLoaded()`, which calls the CF's `InsertSelector()` API Endpoint and passes through the Selectors object.
 3. Calls `OnSessionLoaded()` once a game has begun.
 
 ## Sample Objects
@@ -141,7 +139,6 @@ Selectors = {
     Target = "UUID OF FEAT/PROGRESSION",
     FileType = "Feat or Progression",
     Function = "SelectSpells",
-    Overwrite = "0",
     Params = {
       Guid = "SpellList Entry UUID",
       Amount = "Number of selections available, defaults to 1",
@@ -166,7 +163,6 @@ Selectors = {
     Target = "UUID OF FEAT/PROGRESSION",
     FileType = "Feat or Progression",
     Function = "AddSpells",
-    Overwrite = "0",
     Params = {
       Guid = "SpellList Entry UUID",
       SelectorId = "(Optional), SelectorId value of `DefaultValue/Spells.lsx`",
@@ -189,7 +185,6 @@ Selectors = {
     Target = "UUID OF FEAT/PROGRESSION",
     FileType = "Feat or Progression",
     Function = "SelectPassives or SelectEquipment",
-    Overwrite = "0",
     Params = {
       Guid = "PassiveList/EquipmentList Entry UUID",
       Amount = "Number of selections available",
@@ -209,7 +204,6 @@ Selectors = {
     Target = "UUID OF FEAT/PROGRESSION",
     FileType = "Feat or Progression",
     Function = "SelectAbilityBonus",
-    Overwrite = "0",
     Params = {
       Guid = "AbilityList Entry UUID",
       Amount = "Number of selections available, defaults to 0",
@@ -232,7 +226,6 @@ Selectors = {
     Target = "UUID OF FEAT/PROGRESSION",
     FileType = "Feat or Progression",
     Function = "SelectSkills",
-    Overwrite = "0",
     Params = {
       Guid = "SkillList Entry UUID",
       Amount = "Number of selections available, default to 0",
@@ -252,7 +245,6 @@ Selectors = {
     Target = "UUID OF FEAT/PROGRESSION",
     FileType = "Feat or Progression",
     Function = "SelectSkillsExpertise",
-    Overwrite = "0",
     Params = {
       Guid = "SkillList Entry UUID",
       Amount = "Number of selections available, default to 0",
