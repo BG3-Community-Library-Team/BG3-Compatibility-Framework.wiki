@@ -21,7 +21,7 @@ Now copy the following into `CompatibilityFrameworkConfig.json`:
   "Progressions": [
     {
       "UUID": "UUID for the Main Class' Progression at the level at which subclasses are available  - use this or UUIDs, but not both",
-      "UUID": ["first-class-progression-uuid", "second-class-progression-uuid"],
+      "UUIDs": ["first-class-progression-uuid", "second-class-progression-uuid"],
       "Subclasses": [
         {
           "UUID": "your-subclasses-class-description-uuid - use this or UUIDs, but not both",
