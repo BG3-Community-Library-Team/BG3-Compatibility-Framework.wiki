@@ -38,7 +38,7 @@
           "modGuid": "UUID of Required Mod (Optional)",
           "Action": "Remove",
           "Function": "SelectSpells, AddSpells, SelectSkills, SelectAbilities, SelectAbilityBonus, SelectEquipment, SelectSkillsExpertise, SelectPassives, ReplacePassives",
-          "ListUUID": "uuid of list referenced in selectors first parameter",
+          "UUID": "uuid of list referenced in selectors first parameter",
         }
       ]
     }
