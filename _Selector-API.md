@@ -1,4 +1,4 @@
-To Insert/Remove Selectors to/from a Progression, you have two options: The Config Method or directly calling the API
+To Insert/Remove Selectors to/from a Progression/Feat, you have two options: The Config Method or directly calling the API
 
 ## Config
 
