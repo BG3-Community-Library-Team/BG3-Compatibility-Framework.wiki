@@ -1,3 +1,5 @@
+To Insert/Remove Selectors to/from a Progression, you have two options: The Config Method or directly calling the API
+
 ## Config
 
 ### Addition
