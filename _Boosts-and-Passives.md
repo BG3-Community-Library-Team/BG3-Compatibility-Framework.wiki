@@ -1,3 +1,5 @@
+To Insert/Remove Boosts, PassivesAdded, PassivesRemoved, or Requirements to/from a Progression/Feat, you have two options: The Config Method or directly calling the API
+
 ## Config
 
 ```json
