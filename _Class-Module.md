@@ -1,3 +1,5 @@
+To Insert/Remove Subclasses to/from a Progression, you have two options: The Config Method or directly calling the API
+
 ## Config
 
 ```json
