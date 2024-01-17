@@ -1,3 +1,5 @@
+To insert or remove to/from an Action Resource Group, you have two options, the Config method or directly calling the API
+
 ## Config
 
 ```json
