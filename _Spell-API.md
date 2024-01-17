@@ -1,3 +1,5 @@
+To insert or remove to/from Stat Data(Passives, Spells, etc), you have two options, the Config method or directly calling the API
+
 ## Config
 The Compatibility Framework allows you to modify Stats Data - that is, Spells, Passives, Statuses, Armor, Weapons, etc. A big use case for this would be dynamic insertion of data into a Container Spell, as in the below example, but any field that Script Extender is capable of understanding can be changed - as long as you're not trying to edit a Functor, basically.
 
