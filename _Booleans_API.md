@@ -1,3 +1,5 @@
+To change a boolean value on a Progression/Feat, you have two options: The Config Method or directly calling the API
+
 ## Config
 
 ```json
