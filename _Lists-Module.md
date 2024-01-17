@@ -1,4 +1,4 @@
-To insert or remove to/from Spell, Skill, or PassiveLists, you have two options, the Config method or directly calling the API
+To insert to Spell, Skill, or PassiveLists, you have two options, the Config method or directly calling the API
 
 ## Config
 
