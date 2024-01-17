@@ -1,3 +1,5 @@
+To insert or remove to/from Race child entries, you have two options, the Config method or directly calling the API
+
 ## Configuration
 The Compatibility Framework allows you to dynamically insert and remove children fields from `Races.lsx` entries using a configuration file, `Mods/ModName/ScriptExtender/CompatibilityFrameworkConfig.json`:
 
