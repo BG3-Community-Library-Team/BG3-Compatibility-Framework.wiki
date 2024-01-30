@@ -1,7 +1,7 @@
 ![Baldur's Gate 3 Community Library Header Image - The Baldur's Gate 3 Logo, with the words "Community Library" beneath it, and a glaring Illithid's face to the right side](https://i.imgur.com/asK5Sfk.png)
 
 # What is the Baldur's Gate 3 Compatibility Framework?
-The Compatibility Framework was previously a feature in the Community Library - now its own Project, managed by the same team. The split was done in part due to a desire to keep the Community Library as more of a Modder's Resource, and also to accommodate the need for rapid updates for Compatibility's sake.
+The Compatibility Framework was previously a feature in the Community Library - now its own Project, managed by the same team. The split was done in part due to a desire to keep the Community Library as more of a Modder's Resource, and also to accommodate the need for rapid updates for Compatibility's sake. Compatibility Framework exists to give mod authors an easy way to modify game data in compatible way.
 
 # What Problems Does the Compatibility Framework Solve?
 Subclasses are, by nature, incompatible. The Compatibility Framework aims to provide a central compatibility API, allowing mod authors to call its functions to insert Subclasses, Lists, Progression Fields, and more at Runtime.
