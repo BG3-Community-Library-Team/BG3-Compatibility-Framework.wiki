@@ -7,7 +7,7 @@ To insert to Spell, Skill, or PassiveLists, you have two options, the Config met
   "FileVersion": 1,
   "Lists": [
     {
-      "Action": "Insert",
+      "Action": "Insert or Remove",
       "UUID": "UUID of List",
       "UUIDs": ["UUID of List", "Another UUID of a List"],
       "Type": "SpellList, SkillList, or PassiveList",
@@ -20,17 +20,17 @@ To insert to Spell, Skill, or PassiveLists, you have two options, the Config met
 _Note: Only include UUID ***OR*** UUIDs_
 
 ## API Usage
-The Compatibility Framework contains an API Endpoint to insert into SpellLists, PassiveLists, and SkillLists, allowing better compatibility among mods that deal with Lists.
+The Compatibility Framework contains an API Endpoint to insert into or Remove from AbilityLists, SpellLists, PassiveLists, EquipmentLists, and SkillLists, allowing better compatibility among mods that deal with Lists.
 
 ***`Api.InsertToList`***
-
+***`Api.RemoveFromList`***
 
 Your object will look like this:
 ```lua
 MyList = {
   modGuid = "Your mod's UUID as defined in meta.lsx",
   TargetList = "The UUID of the List you want to insert into",
-  ListType = "Either SpellList, SkillList, or PassiveList",
+  ListType = "Either SpellList, SkillList, EquipmentList, AbilityList, or PassiveList",
   ListItems = {
     "Spell Name, Skill Name, or Passive Name here",
     "Another Spell/SKill/Passive Name",
@@ -38,7 +38,7 @@ MyList = {
   }
 }
 ```
-At this point, it doesn't appear that I can do much with Equipment Lists, Ability Lists, Color Definitions, or CampChestTemplates(all also types of Lists), but I'll be keeping an eye out for SE support of those resource types.
+At this point, it doesn't appear that I can do much with Color Definitions,  but I'll be keeping an eye out for SE support of those resource types.
 
 An example of adding to the Spell Lists:
 
