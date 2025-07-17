@@ -7,7 +7,7 @@ The Compatibility Framework(CF) makes it easy to make your Subclass compatible w
 1. Utilizing the Compatibility Framework's Configuration-Loading method
 2. Utilizing the Compatibility Framework's Exposed API
 
-## Utilizing JSON Configuration Files
+## Utilizing JSON Configuration Files (Preferred)
 To use the CF's Configuration file method, you'll need to do the following:
 
 1. In your mod's Workspace, under `Mod/ModName/`, create a `ScriptExtender` folder if it doesn't already exist.
@@ -38,9 +38,9 @@ Now copy the following into `CompatibilityFrameworkConfig.json`:
 
 To use the CF's API, be sure you have your mod [set up for the Script Extender](https://github.com/Norbyte/bg3se/blob/1e5009ea8bb619341bf394543bcfdb3c9ffe3a9f/API.md#getting-started). Adjacent to your `BootstrapClient.lua` and `BootstrapServer.lua` files, create a file titled `InitCompatabilityFramework.lua`. In your `BoostrapClient.lua` file, paste the following: 
 
-`Ext.Require("InitCompatibilityFramework.lua")`.
+`Ext.Require("InitCompatabilityFramework.lua")`.
 
-Now paste this into your `InitCompatibilityFramework.lua` file:
+Now paste this into your `InitCompatabilityFramework.lua` file:
 
 ```lua
 modGuid = "your-mods-uuid-in-metalsx"
