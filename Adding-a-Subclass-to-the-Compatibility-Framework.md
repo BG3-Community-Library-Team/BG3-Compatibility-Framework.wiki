@@ -2,12 +2,14 @@
 
 ## Getting Started
 
-The Compatibility Framework(CF) makes it easy to make your Subclass compatible with other Subclass mods. There are two options:
+The Compatibility Framework(CF) makes it easy to make your Subclass compatible with other Subclass mods. So easy, in fact, that it's entirely automatic (for Subclasses)! As of version 2.6.5.8, All you need is a valid ClassDescription entry with a ParentGuid value pointing to the ClassDescription node for its parent class, and CF will do the rest.
 
-1. Utilizing the Compatibility Framework's Configuration-Loading method
+If you wish to remove a Subclass from a class, you may pick one of the following methods:
+
+1. Utilizing the Compatibility Framework's Configuration-Loading method (Preferred)
 2. Utilizing the Compatibility Framework's Exposed API
 
-## Utilizing JSON Configuration Files (Preferred)
+## Removing Subclass with JSON Configuration Files (Preferred)
 To use the CF's Configuration file method, you'll need to do the following:
 
 1. In your mod's Workspace, under `Mod/ModName/`, create a `ScriptExtender` folder if it doesn't already exist.
@@ -24,6 +26,7 @@ Now copy the following into `CompatibilityFrameworkConfig.json`:
       "UUIDs": ["first-class-progression-uuid", "second-class-progression-uuid"],
       "Subclasses": [
         {
+          "Action": "Remove"
           "UUID": "your-subclasses-class-description-uuid - use this or UUIDs, but not both",
           "UUIDs": ["first-subclass-class-description-uuid", "second-subclass-class-description-uuid"],
           "modGuid": "UUID Of Mod required for Insertion (Optional - defaults to the one that provides the config)"
@@ -34,7 +37,7 @@ Now copy the following into `CompatibilityFrameworkConfig.json`:
 }
 ```
 
-## Utilizing CF API Directly
+## Removing Subclass with CF API Directly
 
 To use the CF's API, be sure you have your mod [set up for the Script Extender](https://github.com/Norbyte/bg3se/blob/1e5009ea8bb619341bf394543bcfdb3c9ffe3a9f/API.md#getting-started). Adjacent to your `BootstrapClient.lua` and `BootstrapServer.lua` files, create a file titled `InitCompatabilityFramework.lua`. In your `BoostrapClient.lua` file, paste the following: 
 
@@ -51,20 +54,19 @@ if Ext.Mod.IsModLoaded("67fbbd53-7c7d-4cfa-9409-6d737b4d92a9") then
     AuthorSubclass = {
       modGuid = modGuid,
       subClassGuid = subClassGuid,
-      class = "lowercase parent class name or uuid of the progression where you get the subclass choice",
-      subClassName = "English-localized name for your class (Optional)"
+      class = "lowercase parent class name or uuid of the progression where you get the subclass choice"
     }
   }
 
   local function OnStatsLoaded()
-    Mods.SubclassCompatibilityFramework.Api.InsertSubClasses(subClasses)
+    Mods.SubclassCompatibilityFramework.Api.RemoveSubClasses(subClasses)
   end
 
   Ext.Events.StatsLoaded:Subscribe(OnStatsLoaded)
 end
 ```
 
-What this does is, it checks if the SCF is installed by your user. If it is, it builds an object containing your Mod's UUID, your Subclass' UUID, the Parent Class, and a localized version of your Classes name. You'll need to make 4 changes here:
+What this does is, it checks if Compatibility Framework is installed by your user. If it is, it builds an object containing your Mod's UUID, your Subclass' UUID, the Parent Class, and a localized version of your Classes name. You'll need to make 4 changes here:
 
 ***`AuthorSubclass`:*** Replace the part before the `=` with your username and the name of the subclass. Example: `FeriatHexblade`. These can be shortened.
 
@@ -76,27 +78,24 @@ What this does is, it checks if the SCF is installed by your user. If it is, it 
 1. The lower-case name of your classes Parent class. This will typically be one of the following: `barbarian`, `bard`, `cleric`, `druid`, `fighter`, `monk`, `paladin`, `ranger`, `rogue`, `sorcerer`, `warlock`, `wizard`.
 2. The UUID of the Progression at which the subclass options for the parent class become available.
 
-***`subClassName `:*** This field is optional. It will be used for a future sorting feature. Change the value to the English-localized name for your subclass.
 
 Now you're all done! Be sure your mod loads earlier than `CompatibilityFramework`. 
 
-***Note***: If your mod has multiple subclasses within it, you'll want to add an additional object to your `subClasses` table, like so:
+***Note***: If your mod has is removing multiple subclasses, you'll want to add an additional object to your `subClasses` table, like so:
 
 ```lua
 local subClasses = {
     AuthorSubclassA = {
       modGuid = modGuid,
       subClassGuid = subClassAGuid,
-      class = "lowercase parent class name or uuid of the progression where you get the subclass choice",
-      subClassName = "English-localized name for your class (Optional)"
+      class = "lowercase parent class name or uuid of the progression where you get the subclass choice"
     },
     AuthorSubclassB = {
       modGuid = modGuid,
       subClassGuid = subClassBGuid,
-      class = "lowercase parent class name or uuid of the progression where you get the subclass choice",
-      subClassName = "English-localized name for your class (Optional)"
+      class = "lowercase parent class name or uuid of the progression where you get the subclass choice"
     },
   }
 ```
 
-Be sure to define the additional subclasses UUID.
+Be sure to define each subclasses UUID.
