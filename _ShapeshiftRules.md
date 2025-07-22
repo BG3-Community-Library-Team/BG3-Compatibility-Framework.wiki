@@ -10,7 +10,8 @@ The base of your configuration structure should look something like this:
       "UUID": "rulebook-uuid - use this or UUIDs, but not both",
       "UUID": ["first-rulebook-uuid", "second-rulebook-uuid"],
       "modGuid": "UUID of mod required for this to take effect (optional)"
-   }
+    }
+  ]
 }
 ```
 ## ShapeshiftRules - Booleans
