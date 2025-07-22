@@ -1,4 +1,4 @@
-To insert to Spell, Skill, or PassiveLists, you have two options, the Config method or directly calling the API
+To insert or remove to/from Spell, Skill, Ability, Equipment, or PassiveLists, you have two options, the Config method or directly calling the API
 
 ## Config
 
@@ -10,7 +10,7 @@ To insert to Spell, Skill, or PassiveLists, you have two options, the Config met
       "Action": "Insert or Remove",
       "UUID": "UUID of List",
       "UUIDs": ["UUID of List", "Another UUID of a List"],
-      "Type": "SpellList, SkillList, or PassiveList",
+      "Type": "SpellList, SkillList, AbilityList, EquipmentList, or PassiveList",
       "modGuid": "UUID of required mod (Optional)",
       "Items": ["Name of Spell/Passive/etc", "additional spell/passive/etc name"]
     }
