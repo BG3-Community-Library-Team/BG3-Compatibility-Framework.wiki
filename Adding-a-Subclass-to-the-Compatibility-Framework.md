@@ -4,7 +4,7 @@
 
 The Compatibility Framework(CF) makes it easy to make your Subclass compatible with other Subclass mods. So easy, in fact, that it's entirely automatic (for Subclasses)! As of version 2.6.5.8, All you need is a valid ClassDescription entry with a ParentGuid value pointing to the ClassDescription node for its parent class, and CF will do the rest.
 
-If you wish to remove a Subclass from a class, you may pick one of the following methods:
+If you wish to remove a Subclass from a class (Implemented in 2.7.0.0), you may pick one of the following methods:
 
 1. Utilizing the Compatibility Framework's Configuration-Loading method (Preferred)
 2. Utilizing the Compatibility Framework's Exposed API
