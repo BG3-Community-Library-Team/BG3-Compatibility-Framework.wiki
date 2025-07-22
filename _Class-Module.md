@@ -1,4 +1,6 @@
-To Remove Subclasses to/from a Progression, you have two options: The Config Method or directly calling the API
+To Remove Subclasses from a Progression, you have two options: The Config Method or directly calling the API.
+
+Note: Adding subclasses is now automatic as of 2.6.5.8, and requires no action on a mod author's part.
 
 ## Config
 
