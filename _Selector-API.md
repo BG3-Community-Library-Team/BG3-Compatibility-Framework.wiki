@@ -1,5 +1,8 @@
 To Insert/Remove Selectors to/from a Progression/Feat, you have two options: The Config Method or directly calling the API
 
+
+Note, the game reads ReplacePassives as SelectPassives - when manipulating a ReplacePassives selector, you may need to make it a SelectPassives selector instead
+
 ## Config
 
 ### Addition
@@ -14,7 +17,7 @@ To Insert/Remove Selectors to/from a Progression/Feat, you have two options: The
         {
           "modGuid": "UUID of Required Mod (Optional)",
           "Action": "Insert",
-          "Function": "SelectSpells, AddSpells, SelectSkills, SelectAbilities, SelectAbilityBonus, SelectEquipment, SelectSkillsExpertise, SelectPassives, ReplacePassives",
+          "Function": "SelectSpells, AddSpells, SelectSkills, SelectAbilities, SelectAbilityBonus, SelectEquipment, SelectSkillsExpertise, SelectPassives",
           "Params": {
             "Guid": "uuid of list",
             "Amount": "amount to be selectable",
@@ -39,7 +42,7 @@ To Insert/Remove Selectors to/from a Progression/Feat, you have two options: The
         {
           "modGuid": "UUID of Required Mod (Optional)",
           "Action": "Remove",
-          "Function": "SelectSpells, AddSpells, SelectSkills, SelectAbilities, SelectAbilityBonus, SelectEquipment, SelectSkillsExpertise, SelectPassives, ReplacePassives",
+          "Function": "SelectSpells, AddSpells, SelectSkills, SelectAbilities, SelectAbilityBonus, SelectEquipment, SelectSkillsExpertise, SelectPassives",
           "UUID": "uuid of list referenced in selectors first parameter",
         }
       ]
