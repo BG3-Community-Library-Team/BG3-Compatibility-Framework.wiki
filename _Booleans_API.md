@@ -19,6 +19,8 @@ To change a boolean value on a Progression/Feat, you have two options: The Confi
 }
 ```
 
+_Note: The target UUID or UUIDs should never point to data that has a MergedInto attribute. Instead, you should point them to the data that they merge into._
+
 ## API
 
 The Compatibility Framework contains an API Endpoint to set Boolean values in Progressions or Feats
