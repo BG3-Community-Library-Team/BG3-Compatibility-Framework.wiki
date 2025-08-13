@@ -24,6 +24,8 @@ To Insert/Remove Boosts, PassivesAdded, PassivesRemoved, or Requirements to/from
 
 _Note_: "UUID" is for targeting a single Progression/Feat. "UUIDs" is an array, targeting multiple Progressions/Feats. This is used if you want your insert/removal action to target multiple Progressions/Feats with the same change.
 
+_2nd Note: The target UUID or UUIDs should never point to data that has a MergedInto attribute. Instead, you should point them to the data that they merge into._
+
 ## API
 
 The Compatibility Framework contains an API Endpoint to insert Boosts and PassivesAdded/Removed, allowing further compatibility among mods that deal with Progressions and Feats.
