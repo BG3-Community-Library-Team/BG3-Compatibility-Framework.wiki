@@ -30,6 +30,8 @@ Note, the game reads ReplacePassives as SelectPassives - when manipulating a Rep
 }
 ```
 
+_Note: The target UUID or UUIDs should never point to data that has a MergedInto attribute. Instead, you should point them to the data that they merge into._
+
 ### Removal
 ```json
 {
