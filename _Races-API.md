@@ -30,6 +30,8 @@ The Compatibility Framework allows you to dynamically insert and remove children
 
 The `Type` field corresponds to the `node id=""` value of a given element. You can add and remove multiple entries by providing additional objects wrapped in curly braces.
 
+_Note: The target UUID or UUIDs should never point to data that has a MergedInto attribute. Instead, you should point them to the data that they merge into._
+
 ## API
 The Compatibility Framework also allows you to dynamically insert and remove children fields from `Races.lsx` entries in LUA using the following Endpoints, if you feel more comfortable making the changes in lua:
 
