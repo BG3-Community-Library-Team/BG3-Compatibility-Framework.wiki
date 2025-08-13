@@ -24,6 +24,8 @@ Note: Adding subclasses is now automatic as of 2.6.5.8, and requires no action o
 }
 ```
 
+_Note: The target UUID or UUIDs should never point to data that has a MergedInto attribute. Instead, you should point them to the data that they merge into._
+
 ## API
 ### Api.RemoveSubClasses
 
