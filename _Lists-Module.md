@@ -19,6 +19,7 @@ To insert or remove to/from Spell, Skill, Ability, Equipment, or PassiveLists, y
 ```
 _Note: Only include UUID ***OR*** UUIDs_
 
+_2nd Note: The target UUID or UUIDs should never point to a List that has a MergedInto attribute. Instead, you should point them to the list that they merge into._
 ## API Usage
 The Compatibility Framework contains an API Endpoint to insert into or Remove from AbilityLists, SpellLists, PassiveLists, EquipmentLists, and SkillLists, allowing better compatibility among mods that deal with Lists.
 
