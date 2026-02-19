@@ -2,20 +2,35 @@
 
 ## Getting Started
 
-The Compatibility Framework(CF) makes it easy to make your Subclass compatible with other Subclass mods. So easy, in fact, that it's entirely automatic (for Subclasses)! As of version 2.6.5.8, All you need is a valid ClassDescription entry with a ParentGuid value pointing to the ClassDescription node for its parent class, and CF will do the rest.
+The Compatibility Framework(CF) makes it easy to make your Subclass compatible with other Subclass mods. So easy, in fact, that it's entirely automatic (for Subclasses)! **As of version 2.6.5.8, All you need is a valid ClassDescription entry with a ParentGuid value pointing to the ClassDescription node for its parent class, and CF will do the rest.**
 
 If you wish to remove a Subclass from a class (Implemented in 2.7.0.0), you may pick one of the following methods:
 
 1. Utilizing the Compatibility Framework's Configuration-Loading method (Preferred)
 2. Utilizing the Compatibility Framework's Exposed API
 
-## Removing Subclass with JSON Configuration Files (Preferred)
+## Removing Subclass with JSON or YAML Configuration Files (Preferred)
 To use the CF's Configuration file method, you'll need to do the following:
 
 1. In your mod's Workspace, under `Mod/ModName/`, create a `ScriptExtender` folder if it doesn't already exist.
-2. In the newly-created `ScriptExtender` folder, create a new file, `CompatibilityFrameworkConfig.json`.
+2. In the newly-created `ScriptExtender` folder, create a new file, `CompatibilityFrameworkConfig.json` or `CompatibilityFrameworkConfig.yaml`.
 
-Now copy the following into `CompatibilityFrameworkConfig.json`:
+You may use one of two different types of file: YAML or JSON. Traditionally, JSON was used to create configuration files, but as of **2.8.0.0**, YAML is also supported.
+
+### YAML Example
+```yaml
+FileVersion: 1
+
+Progressions:
+  - UUID: "UUID for the Main Class' Progression at the level at which subclasses are available  - use this or UUIDs, but not both"
+    Subclasses:
+      - Action: Remove
+        UUID: "uuid-for-subclass-class-description"
+        SubClassName: Subclass Name
+        Class: class name
+
+```
+### JSON Example
 
 ```json
 {
