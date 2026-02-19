@@ -10,8 +10,6 @@ Origins support three subsections:
 ## YAML Configuration (Recommended - v2.8.0.0)
 The Compatibility Framework allows you to dynamically modify Origin entries using a yaml configuration file, `Mods/ModName/ScriptExtender/CompatibilityFrameworkConfig.yaml`:
 
-You can also use a YAML configuration file at `Mods/<YourMod>/ScriptExtender/CompatibilityFrameworkConfig.yaml`:
-
 ```yaml
 FileVersion: 1
 
@@ -138,6 +136,7 @@ Each alias produces an independent deep copy.
 
 
 ## JSON Configuration File
+You may instead use a json configuration file, `Mods/ModName/ScriptExtender/CompatibilityFrameworkConfig.json`:
 
 ```json
 {
