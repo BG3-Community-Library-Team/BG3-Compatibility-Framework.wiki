@@ -1,7 +1,7 @@
 To Insert/Remove Boosts, PassivesAdded, PassivesRemoved, or Requirements to/from a Progression/Feat, you have a few options, JSON or YAML Config file, or directly calling the API
 
 ## YAML Configuration (Recommended - v2.8.0.0)
-The Compatibility Framework allows you to dynamically insert and remove children fields from `Races.lsx` entries using a yaml configuration file, `Mods/ModName/ScriptExtender/CompatibilityFrameworkConfig.yaml`:
+The Compatibility Framework allows you to dynamically modify Boosts and Passives in Feats and Progressions using a yaml configuration file, `Mods/ModName/ScriptExtender/CompatibilityFrameworkConfig.yaml`:
 
 Strings live inside a `Progressions` or `Feats` entry, alongside any Selectors or Booleans you may also define.
 
