@@ -4,7 +4,7 @@ Adding subclasses is now automatic as of 2.6.5.8, and requires no action on a mo
 # Subclass Removal
 To Remove Subclasses from a Progression (Implemented in 2.7.0.0), you have two options: The Config Method or directly calling the API. You may do this with a `CompatibilityFrameworkConfig.json` or `CompatibilityFrameworkConfig.yaml` file placed in your `Mods/ModName/ScriptExtender/` folder.
 
-## YAML Config (Recommended)
+## YAML Config (Recommended - v2.8.0.0)
 ```yaml
 FileVersion: 1
 
