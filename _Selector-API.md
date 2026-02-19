@@ -1,6 +1,6 @@
 To Insert/Remove Selectors to/from a Progression/Feat, you have a few options, JSON or YAML Config file, or directly calling the API
 
->> **Note** The game reads ReplacePassives as SelectPassives - when manipulating a ReplacePassives selector, you may need to make it a SelectPassives selector instead
+> **Note:**  The game reads ReplacePassives as SelectPassives - when manipulating a ReplacePassives selector, you may need to make it a SelectPassives selector instead
 
 ## YAML Configuration (Recommended - v2.8.0.0)
 The Compatibility Framework allows you to dynamically insert and remove children fields from `Races.lsx` entries using a yaml configuration file, `Mods/ModName/ScriptExtender/CompatibilityFrameworkConfig.yaml`:
