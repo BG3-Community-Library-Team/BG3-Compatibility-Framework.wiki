@@ -77,7 +77,7 @@ Each alias produces an independent deep copy.
   "Progressions": [
     {
       "UUID": "class-progression-uuid - use this or UUIDs, but not both",
-      "UUID": ["first-class-progression-uuid", "second-class-progression-uuid"],
+      "UUIDs": ["first-class-progression-uuid", "second-class-progression-uuid"],
       "Booleans": [
         {
           "Key": "AllowImprovement, IsMulticlass, or CanBeTakenMultipleTimes"
