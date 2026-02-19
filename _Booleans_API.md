@@ -25,8 +25,6 @@ Feats:
         Value: false
 ```
 
-#### Multiple targets (UUIDs)
-
 Use `UUIDs` instead of `UUID` at the progression/feat level to apply the
 same boolean change to multiple targets:
 
