@@ -28,7 +28,7 @@ Progressions:
       "UUIDs": ["first-class-progression-uuid", "second-class-progression-uuid"],
       "Subclasses": [
         {
-          "Action": "Remove"
+          "Action": "Remove",
           "UUID": "your-subclasses-class-description-uuid - use this or UUIDs, but not both",
           "UUIDs": ["first-subclass-class-description-uuid", "second-subclass-class-description-uuid"],
           "modGuid": "UUID Of Mod required for Removal (Optional - defaults to the one that provides the config)"
