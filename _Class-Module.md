@@ -1,9 +1,24 @@
-To Remove Subclasses from a Progression (Implemented in 2.7.0.0), you have two options: The Config Method or directly calling the API.
+# Subclass Addition
+Adding subclasses is now automatic as of 2.6.5.8, and requires no action on a mod author's part. All you need is a valid ClassDescription entry with a ParentGuid value pointing to the ClassDescription node for its parent class, and CF will do the rest.
 
-Note: Adding subclasses is now automatic as of 2.6.5.8, and requires no action on a mod author's part.
+# Subclass Removal
+To Remove Subclasses from a Progression (Implemented in 2.7.0.0), you have two options: The Config Method or directly calling the API. You may do this with a `CompatibilityFrameworkConfig.json` or `CompatibilityFrameworkConfig.yaml` file placed in your `Mods/ModName/ScriptExtender/` folder.
 
-## Config
+## YAML Config (Recommended)
+```yaml
+FileVersion: 1
 
+Progressions:
+  - UUID: "UUID for the Main Class' Progression at the level at which subclasses are available  - use this or UUIDs, but not both"
+    Subclasses:
+      - Action: Remove
+        UUID: "uuid-for-subclass-class-description"
+        SubClassName: Subclass Name
+        Class: class name
+
+```
+
+## JSON Config
 ```json
 {
   "FileVersion": 1,
