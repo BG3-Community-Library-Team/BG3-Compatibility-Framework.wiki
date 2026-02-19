@@ -1,7 +1,7 @@
 To insert or remove to/from Spell, Skill, Ability, Equipment, or PassiveLists, you have a few options, JSON or YAML Config file, or directly calling the API.
 
 ## YAML Configuration (Recommended - v2.8.0.0)
-The Compatibility Framework allows you to dynamically insert and remove children fields from `Races.lsx` entries using a yaml configuration file, `Mods/ModName/ScriptExtender/CompatibilityFrameworkConfig.yaml`:
+The Compatibility Framework allows you to dynamically Modify List data using a yaml configuration file, `Mods/ModName/ScriptExtender/CompatibilityFrameworkConfig.yaml`:
 
 ```yaml
 FileVersion: 1
