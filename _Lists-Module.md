@@ -1,6 +1,98 @@
-To insert or remove to/from Spell, Skill, Ability, Equipment, or PassiveLists, you have two options, the Config method or directly calling the API
+To insert or remove to/from Spell, Skill, Ability, Equipment, or PassiveLists, you have a few options, JSON or YAML Config file, or directly calling the API.
 
-## Config
+## YAML Configuration (Recommended - v2.8.0.0)
+The Compatibility Framework allows you to dynamically insert and remove children fields from `Races.lsx` entries using a yaml configuration file, `Mods/ModName/ScriptExtender/CompatibilityFrameworkConfig.yaml`:
+
+```yaml
+FileVersion: 1
+
+Lists:
+  - Action: Insert
+    UUID: "cdea5ca8-e43f-4830-a265-76fec11ab79a"
+    Type: SpellList
+    Items:
+      - "Target_HoldPerson"
+      - "CL_Target_SkeletonFinger"
+```
+
+Use `UUIDs` instead of `UUID` to apply the same items to more than one list
+in a single entry:
+
+```yaml
+Lists:
+  - Action: Insert
+    UUIDs:
+      - "cdea5ca8-e43f-4830-a265-76fec11ab79a"
+      - "a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+    Type: SpellList
+    Items:
+      - "Target_HoldPerson"
+      - "CL_Target_SkeletonFinger"
+```
+
+#### Remove example
+
+```yaml
+Lists:
+  - Action: Remove
+    UUID: "cdea5ca8-e43f-4830-a265-76fec11ab79a"
+    Type: SpellList
+    Items:
+      - "Target_HoldPerson"
+```
+
+#### Optional mod dependency
+
+Add `modGuid` to make an entry conditional on another mod being loaded:
+
+```yaml
+Lists:
+  - Action: Insert
+    UUID: "cdea5ca8-e43f-4830-a265-76fec11ab79a"
+    Type: SpellList
+    modGuid: "67fbbd53-7c7d-4cfa-9409-6d737b4d92a9"
+    Items:
+      - "Target_HoldPerson"
+```
+
+| Field     | Required | Description |
+|-----------|----------|-------------|
+| `Action`  | Yes      | `Insert` or `Remove` |
+| `UUID`    | Yes*     | UUID of the target list |
+| `UUIDs`   | Yes*     | Array of list UUIDs (use instead of `UUID` to target multiple lists) |
+| `Type`    | Yes      | `SpellList`, `SkillList`, `AbilityList`, `EquipmentList`, or `PassiveList` |
+| `Items`   | Yes      | Array of item names (spell names, passive names, etc.) |
+| `modGuid` | No       | UUID of a required mod; entry is skipped if that mod is not loaded |
+
+\* Provide either `UUID` or `UUIDs`, not both.
+
+> **Note:** The target UUID(s) should never point to a list that has a
+> `MergedInto` attribute. Instead, point them to the list that they merge into.
+
+#### YAML Anchors & Aliases
+
+You can use YAML anchors to reuse a shared item list across multiple entries:
+
+```yaml
+_common_spells: &common_spells
+  - "Target_HoldPerson"
+  - "CL_Target_SkeletonFinger"
+
+Lists:
+  - Action: Insert
+    UUID: "cdea5ca8-e43f-4830-a265-76fec11ab79a"
+    Type: SpellList
+    Items: *common_spells
+  - Action: Insert
+    UUID: "a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+    Type: SpellList
+    Items: *common_spells
+```
+
+Each alias produces an independent deep copy.
+
+## JSON Configuration
+You may instead use a json configuration file, `Mods/ModName/ScriptExtender/CompatibilityFrameworkConfig.json`:
 
 ```json
 {
