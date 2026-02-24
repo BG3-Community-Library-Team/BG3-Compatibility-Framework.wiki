@@ -28,7 +28,7 @@ Origins:
         Value: "new-class-uuid"
     Strings:
       - Action: Insert
-        Type: Passive 
+        Type: Passives 
         Strings:
           - "MyCustomPassive"
           - "AnotherPassive"
