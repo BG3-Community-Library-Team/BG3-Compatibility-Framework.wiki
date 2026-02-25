@@ -55,19 +55,106 @@ Lists:
       - "Target_HoldPerson"
 ```
 
-| Field     | Required | Description |
-|-----------|----------|-------------|
-| `Action`  | Yes      | `Insert` or `Remove` |
-| `UUID`    | Yes*     | UUID of the target list |
-| `UUIDs`   | Yes*     | Array of list UUIDs (use instead of `UUID` to target multiple lists) |
-| `Type`    | Yes      | `SpellList`, `SkillList`, `AbilityList`, `EquipmentList`, or `PassiveList` |
-| `Items`   | Yes      | Array of item names (spell names, passive names, etc.) |
-| `modGuid` | No       | UUID of a required mod; entry is skipped if that mod is not loaded |
+| Field | Required | Description |
+|---|---|---|
+| Action | Yes | `Insert` or `Remove` |
+| UUID | Yes* | UUID or array of of the target list (may also use UUIDs) |
+| Type | Yes | `SpellList`, `SkillList`, `AbilityList`, `EquipmentList`, or `PassiveList` |
+| Items | Yes** | Array of item names (spell names, passive names, etc.) |
+| Inherit | No** | UUID or array of UUIDs of source lists to inherit all items from (always treated as Insert) |
+| Exclude | No** | UUID or array of UUIDs of source lists whose items should be removed (always treated as Remove) |
+| modGuid | No | UUID of a required mod; entry is skipped if that mod is not loaded |
 
-\* Provide either `UUID` or `UUIDs`, not both.
+\*\* At least one of `Items`, `Inherit`, or `Exclude` must be provided.
 
-> **Note:** The target UUID(s) should never point to a list that has a
-> `MergedInto` attribute. Instead, point them to the list that they merge into.
+> **Note:** The target UUID(s) should never point to a list that has a `MergedInto` attribute. Instead, point them to the list that they merge into.
+
+#### Inherit from another list
+
+Use `Inherit` to pull all items from one or more source lists into your target list. This is always treated as an **Insert** operation regardless of the entry's `Action` field.
+
+`Inherit` accepts a single UUID string or an array of UUID strings.
+
+```yaml
+Lists:
+  - Action: Insert
+    UUID: "target-list-uuid"
+    Type: SpellList
+    Inherit: "source-list-uuid"
+```
+
+Inherit from multiple source lists:
+
+```yaml
+Lists:
+  - Action: Insert
+    UUID: "target-list-uuid"
+    Type: SpellList
+    Inherit:
+      - "source-list-A"
+      - "source-list-B"
+```
+
+> **Note:** Inheritance is **transitive** — if Source List A itself inherits from Source List C, your target list will also receive Source List C's items. Circular inheritance is detected and safely ignored.
+
+#### Exclude items from another list
+
+Use `Exclude` to remove all items belonging to one or more source lists from your target list. This is always treated as a **Remove** operation regardless of the entry's `Action` field.
+
+`Exclude` accepts a single UUID string or an array of UUID strings.
+
+```yaml
+Lists:
+  - Action: Remove
+    UUID: "target-list-uuid"
+    Type: SpellList
+    Exclude: "unwanted-list-uuid"
+```
+
+Exclude from multiple source lists:
+
+```yaml
+Lists:
+  - Action: Remove
+    UUID: "target-list-uuid"
+    Type: SpellList
+    Exclude:
+      - "unwanted-list-uuid-1"
+      - "unwanted-list-uuid-2"
+```
+
+> **Note:** Exclusion is **not transitive** — only items directly in the specified source list are removed. Items that the source list itself inherits from elsewhere are not affected.
+
+#### Combining Items, Inherit, and Exclude
+
+You can use `Items`, `Inherit`, and `Exclude` together in a single entry. Each field is processed independently:
+
+- `Items` follows the entry's `Action` (Insert or Remove)
+- `Inherit` always inserts items from the source list(s)
+- `Exclude` always removes items from the source list(s)
+
+```yaml
+Lists:
+  - Action: Insert
+    UUID: "target-list-uuid"
+    Type: SpellList
+    Items:
+      - "Target_HoldPerson"
+    Inherit: "source-list-uuid"
+    Exclude: "unwanted-list-uuid"
+```
+
+In this example:
+1. Items from `source-list-uuid` are inherited into the target list
+2. `Target_HoldPerson` is explicitly added
+3. Any items found in `unwanted-list-uuid` are removed from the final result
+
+**Resolution order at commit time:**
+1. Base game items in the target list
+2. Inherited items (from `Inherit` sources)
+3. Explicit additions (from `Items` with `Action: Insert`)
+4. Excluded items removed (from `Exclude` sources)
+5. Explicit removals (from `Items` with `Action: Remove`)
 
 #### YAML Anchors & Aliases
 
@@ -100,23 +187,29 @@ You may instead use a json configuration file, `Mods/ModName/ScriptExtender/Comp
   "Lists": [
     {
       "Action": "Insert or Remove",
-      "UUID": "UUID of List",
-      "UUIDs": ["UUID of List", "Another UUID of a List"],
+      "UUID": "UUID of List" OR ["UUID of List", "Another UUID of a List"],
       "Type": "SpellList, SkillList, AbilityList, EquipmentList, or PassiveList",
       "modGuid": "UUID of required mod (Optional)",
-      "Items": ["Name of Spell/Passive/etc", "additional spell/passive/etc name"]
+      "Items": ["Name of Spell/Passive/etc", "additional spell/passive/etc name"],
+      "Inherit": "Source List UUID or Array of Source List UUIDs (Optional)",
+      "Exclude": "Source List UUID or Array of Source List UUIDs (Optional)"
     }
   ]
 }
 ```
-_Note: Only include UUID ***OR*** UUIDs_
 
-_2nd Note: The target UUID or UUIDs should never point to a List that has a MergedInto attribute. Instead, you should point them to the list that they merge into._
+_Note: The target UUID or UUIDs should never point to a List that has a MergedInto attribute. Instead, you should point them to the list that they merge into._
+
 ## API Usage
 The Compatibility Framework contains an API Endpoint to insert into or Remove from AbilityLists, SpellLists, PassiveLists, EquipmentLists, and SkillLists, allowing better compatibility among mods that deal with Lists.
 
-***`Api.InsertToList`***
-***`Api.RemoveFromList`***
+| Method | Purpose |
+|---|---|
+| `Api.InsertToList` | Add explicit items to a list |
+| `Api.RemoveFromList` | Remove explicit items from a list |
+| `Api.InheritList` | Inherit items from source list(s) into a target list |
+| `Api.ExcludeFromList` | Exclude items belonging to source list(s) from a target list |
+
 
 Your object will look like this:
 ```lua
@@ -131,6 +224,23 @@ MyList = {
   }
 }
 ```
+
+#### Payload Fields
+
+| Field | Type | Required | Description |
+|---|---|---|---|
+| `modGuid` | `string` | Yes | UUID of the calling mod (as defined in `meta.lsx`) |
+| `TargetList` | `string` | Yes | UUID of the target list to modify |
+| `ListType` | `string` | Yes | `SpellList`, `SkillList`, `EquipmentList`, `AbilityList`, or `PassiveList` |
+| `ListItems` | `table` | No* | Explicit items to add/remove |
+| `InheritFrom` | `string[]` | No* | UUIDs of lists to inherit all items from |
+| `ExcludeFrom` | `string[]` | No* | UUIDs of lists whose items should be excluded |
+
+\* At least one of `ListItems`, `InheritFrom`, or `ExcludeFrom` must be present.
+
+> **Note:** In the API, inheritance source UUIDs use the field name `InheritFrom` (not `Inherit`), and exclusion source UUIDs use `ExcludeFrom` (not `Exclude`). The config files use the shorter `Inherit`/`Exclude` names, which are automatically translated.
+
+
 At this point, it doesn't appear that I can do much with Color Definitions,  but I'll be keeping an eye out for SE support of those resource types.
 
 An example of adding to the Spell Lists:
@@ -157,3 +267,66 @@ end
 ```
 
 This example uses the Shadar-Kai Spell List from Community Library, adding Target_HoldPerson and CL_Target_SkeletonFinger to the list.
+
+#### Inheriting from a source list (API)
+
+Use `Api.InheritList` to pull all items from one or more source lists into a target list:
+
+```lua
+local inheritPayload = {
+  {
+    modGuid = "your-mod-guid",
+    TargetList = "target-list-uuid",
+    ListType = "SpellList",
+    InheritFrom = { "source-list-uuid-A", "source-list-uuid-B" }
+  }
+}
+
+local function OnStatsLoaded()
+  Mods.SubclassCompatibilityFramework.Api.InheritList(inheritPayload)
+end
+Ext.Events.StatsLoaded:Subscribe(OnStatsLoaded)
+```
+
+#### Excluding items from a source list (API)
+
+Use `Api.ExcludeFromList` to remove all items belonging to a source list from a target list:
+
+```lua
+local excludePayload = {
+  {
+    modGuid = "your-mod-guid",
+    TargetList = "target-list-uuid",
+    ListType = "SpellList",
+    ExcludeFrom = { "unwanted-list-uuid" }
+  }
+}
+
+local function OnStatsLoaded()
+  Mods.SubclassCompatibilityFramework.Api.ExcludeFromList(excludePayload)
+end
+Ext.Events.StatsLoaded:Subscribe(OnStatsLoaded)
+```
+
+#### Combining Items with Inherit/Exclude (API)
+
+You can include `InheritFrom` and/or `ExcludeFrom` alongside `ListItems` in a single payload passed to `Api.InsertToList`:
+
+```lua
+local combinedPayload = {
+  {
+    modGuid = "your-mod-guid",
+    TargetList = "target-list-uuid",
+    ListType = "SpellList",
+    ListItems = { "Target_HoldPerson" },
+    InheritFrom = { "source-list-uuid" }
+  }
+}
+
+local function OnStatsLoaded()
+  Mods.SubclassCompatibilityFramework.Api.InsertToList(combinedPayload)
+end
+Ext.Events.StatsLoaded:Subscribe(OnStatsLoaded)
+```
+
+> **Important:** `InheritFrom` is only processed on Add/Insert actions and `ExcludeFrom` is only processed on Remove actions. If you pair a field with the wrong action type (e.g. `ExcludeFrom` on `Api.InsertToList`), a warning will be logged identifying your mod and the mismatched field will be skipped.
