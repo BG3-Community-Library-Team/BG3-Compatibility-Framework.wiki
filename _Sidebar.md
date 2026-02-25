@@ -8,6 +8,7 @@
    - [Selectors](https://github.com/BG3-Community-Library-Team/BG3-Subclass-Compatibility-Framework/wiki/_Selector-API)
    - [Boosts/Passives/Requirements](https://github.com/BG3-Community-Library-Team/BG3-Subclass-Compatibility-Framework/wiki/_Boosts-and-Passives)
    - [Booleans (True/False)](https://github.com/BG3-Community-Library-Team/BG3-Compatibility-Framework/wiki/_Booleans_API)
+- [BackgroundGoal Module](https://github.com/BG3-Community-Library-Team/BG3-Compatibility-Framework/wiki/_BackgroundGoal-Module)
 - [Races Module](https://github.com/BG3-Community-Library-Team/BG3-Compatibility-Framework/wiki/_Races-API)
 - [Origin Module](https://github.com/BG3-Community-Library-Team/BG3-Compatibility-Framework/wiki/_Origin-Module)
 - [Lists Module](https://github.com/BG3-Community-Library-Team/BG3-Compatibility-Framework/wiki/_Lists-Module)
