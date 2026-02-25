@@ -1,4 +1,4 @@
-> Expanded in v2.9.0.0 (Blacklist support introduced v2.6.5.8)
+> Expanded in v2.9.0.0 (Blacklist support introduced v2.7.0.0)
 
 To modify values for ClassDescription entries in a compatible way, you have a few options: JSON or YAML Config file, or directly calling the API.
 
