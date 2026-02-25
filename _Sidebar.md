@@ -12,6 +12,7 @@
 - [Action Resource Groups Module](https://github.com/BG3-Community-Library-Team/BG3-Compatibility-Framework/wiki/_ActionResourceGroup%E2%80%90API)
 - [Background Module](https://github.com/BG3-Community-Library-Team/BG3-Compatibility-Framework/wiki/_Background-Module)
 - [BackgroundGoal Module](https://github.com/BG3-Community-Library-Team/BG3-Compatibility-Framework/wiki/_BackgroundGoal-Module)
+- [ClassDescription Module](https://github.com/BG3-Community-Library-Team/BG3-Compatibility-Framework/wiki/_ClassDescription-Module)
 - [Lists Module](https://github.com/BG3-Community-Library-Team/BG3-Compatibility-Framework/wiki/_Lists-Module)
 - [Origin Module](https://github.com/BG3-Community-Library-Team/BG3-Compatibility-Framework/wiki/_Origin-Module)
 - [Races Module](https://github.com/BG3-Community-Library-Team/BG3-Compatibility-Framework/wiki/_Races-API)
